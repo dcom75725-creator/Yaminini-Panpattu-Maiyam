@@ -138,6 +138,11 @@
         .modal-backdrop {
             backdrop-filter: blur(5px);
         }
+
+        html[lang="ta"] body,
+        html[lang="ta"] .font-serif {
+            font-family: "Noto Sans Tamil", sans-serif;
+        }
     </style>
 </head>
 <body class="antialiased selection:bg-gold/30 selection:text-maroon-dark">
@@ -168,6 +173,13 @@
                         Support / Donate
                     </a>
                 </nav>
+
+                <label class="sr-only" for="language-select">Choose language</label>
+                <select id="language-select" aria-label="Choose language"
+                        class="shrink-0 rounded-lg border border-gold/50 bg-ivory px-2 py-1.5 text-xs font-semibold text-maroon focus:outline-none focus:ring-2 focus:ring-maroon/30">
+                    <option value="en">English</option>
+                    <option value="ta">தமிழ்</option>
+                </select>
 
                 <!-- Mobile Menu Button -->
                 <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl text-maroon hover:bg-maroon/10 transition-colors">
@@ -443,7 +455,7 @@
 
                 <article class="bg-ivory p-6 sm:p-8 rounded-3xl border border-gold/35 shadow-sm">
                     <h3 class="font-serif text-xl font-bold text-maroon mb-3">தமிழ் தகவல்கள் / Tamil Information</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">A fuller Tamil-language version and language switch will be added after the translations are reviewed. Some Tamil headings and details are already available on this page.</p>
+                    <p class="text-sm text-charcoal/80 leading-relaxed">Choose தமிழ் from the language menu to read this page in Tamil.</p>
                 </article>
             </div>
         </div>
@@ -689,6 +701,236 @@
 
     <!-- ==================== JAVASCRIPT ==================== -->
     <script>
+        const tamilTranslations = {
+            "Our Story": "எங்கள் வரலாறு",
+            "What We Do": "நாங்கள் செய்வது",
+            "Events & Impact": "நிகழ்வுகள் & சமூகப் பணி",
+            "Gallery": "புகைப்படத் தொகுப்பு",
+            "Help / Enquiry": "உதவி / விசாரணை",
+            "Support / Donate": "ஆதரவு / நன்கொடை",
+            "Founded in 2015": "2015-ல் தொடங்கப்பட்டது",
+            "Varpattu, Ponnamaravathi, Tamil Nadu": "வார்பட்டு, பொன்னமராவதி, தமிழ்நாடு",
+            "All human beings are born equal — Thirukkural (972)": "பிறப்பால் எல்லா உயிர்களும் சமம் — திருக்குறள் (972)",
+            "Empowering village youth, motivating students to excel in education, celebrating Tamil culture together, and honoring dedicated community achievers in Varpattu since 2015.": "2015 முதல் வார்பட்டில் இளைஞர்களை மேம்படுத்தி, மாணவர்கள் கல்வியில் சிறந்து விளங்க ஊக்குவித்து, தமிழ் கலாசாரத்தை ஒன்றாகக் கொண்டாடி, சமூகத்திற்கு அர்ப்பணிப்புடன் சேவை செய்பவர்களைப் பாராட்டுகிறோம்.",
+            "Explore Our Work": "எங்கள் பணிகளைப் பாருங்கள்",
+            "Founded": "தொடங்கப்பட்டது",
+            "Student Encouragement": "மாணவர் ஊக்கம்",
+            "10th & +2 awards": "10ஆம் வகுப்பு மற்றும் +2 விருதுகள்",
+            "Education": "கல்வி",
+            "Festivals & Community": "திருவிழாக்கள் & சமூகம்",
+            "Pongal, Diwali & more": "பொங்கல், தீபாவளி மற்றும் பல",
+            "Culture": "கலாசாரம்",
+            "Local Achievers": "உள்ளூர் சாதனையாளர்கள்",
+            "Community contributions": "சமூகப் பங்களிப்புகள்",
+            "Recognition": "பாராட்டு",
+            "Our Story & Journey (2015 – 2026)": "எங்கள் வரலாறும் பயணமும் (2015 – 2026)",
+            "Established in 2015 in Varpattu, Ponnamaravathi (Pudukkottai District), Yaminini Panpattu Maiyam is a grassroots cultural and social trust built by passionate youth and elders. Our mission is simple yet deeply meaningful: encourage every child in our village to study well, unite all families through shared festivals, remember great social reformers, and celebrate the real-life heroes serving our community.": "புதுக்கோட்டை மாவட்டம், பொன்னமராவதி அருகிலுள்ள வார்பட்டில் 2015-ல் இளைஞர்களும் பெரியோர்களும் இணைந்து யாமினி பண்பாட்டு மையத்தைத் தொடங்கினர். எங்கள் நோக்கம்: ஒவ்வொரு குழந்தையும் நன்றாகக் கல்வி கற்க ஊக்குவித்தல், திருவிழாக்கள் மூலம் குடும்பங்களை ஒன்றிணைத்தல், சமூக சீர்திருத்தத் தலைவர்களை நினைவுகூருதல், சமூகத்திற்கு சேவை செய்பவர்களைப் பாராட்டுதல்.",
+            "Trust Founded": "அறக்கட்டளை தொடக்கம்",
+            "Yaminini Panpattu Maiyam was founded in Varpattu to promote unity, education, and Tamil cultural heritage across all generations.": "அனைத்து தலைமுறையினரிடையே ஒற்றுமை, கல்வி மற்றும் தமிழ் பண்பாட்டு மரபை வளர்க்க வார்பட்டில் யாமினி பண்பாட்டு மையம் தொடங்கப்பட்டது.",
+            "Festivals & Leaders": "திருவிழாக்களும் தலைவர்களும்",
+            "Started annual Samathuva Pongal, Diwali, Children's Day, and birth anniversary programs honoring Dr. B.R. Ambedkar and Perunthalaivar Kamarajar.": "சமத்துவப் பொங்கல், தீபாவளி, குழந்தைகள் தினம் மற்றும் டாக்டர் பி.ஆர். அம்பேத்கர், பெருந்தலைவர் காமராஜர் பிறந்தநாள் நிகழ்ச்சிகள் ஆண்டுதோறும் நடத்தப்பட்டன.",
+            "Student & Achiever Awards": "மாணவர் மற்றும் சாதனையாளர் விருதுகள்",
+            "Expanded stage felicitations for 10th (SSLC) and +2 (HSC) top scorers and launched annual honors for local doctors, police officers, and social activists.": "10ஆம் வகுப்பு (SSLC), +2 (HSC) தேர்வுகளில் சிறந்த மதிப்பெண் பெற்ற மாணவர்களுக்கு மேடையில் பாராட்டு வழங்கப்பட்டது. உள்ளூர் மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்களுக்கும் ஆண்டு தோறும் விருதுகள் வழங்கத் தொடங்கினோம்.",
+            "Decade of Impact": "சமூகப் பணியின் பத்தாண்டுகள்",
+            "Celebrating over 10+ years of community service in Varpattu with vibrant gatherings, youth leadership, and continuous encouragement for local children.": "வார்பட்டில் பத்தாண்டுகளுக்கும் மேலான சமூகப் பணியை விழாக்கள், இளைஞர் தலைமைத்துவம் மற்றும் குழந்தைகளுக்கான தொடர்ச்சியான ஊக்கத்தின் மூலம் கொண்டாடுகிறோம்.",
+            "What We Do": "எங்கள் பணிகள்",
+            "Four pillars of grassroots action driven by our trust members and youth volunteers in Varpattu.": "வார்பட்டில் எங்கள் அறக்கட்டளை உறுப்பினர்களும் இளைஞர் தன்னார்வலர்களும் மேற்கொள்ளும் நான்கு முக்கியப் பணிகள்.",
+            "Student Motivation & Academic Encouragement": "மாணவர் ஊக்கமும் கல்வி ஊக்குவிப்பும்",
+            "Motivating local children in Varpattu to focus on their studies, hosting special encouragement functions, and presenting awards and prizes to top-scoring 10th (SSLC) and +2 (HSC) students.": "வார்பட்டு குழந்தைகள் கல்வியில் கவனம் செலுத்த ஊக்குவித்து, சிறப்பு பாராட்டு நிகழ்ச்சிகள் நடத்தி, 10ஆம் வகுப்பு (SSLC), +2 (HSC) தேர்வுகளில் சிறந்த மதிப்பெண் பெற்ற மாணவர்களுக்கு விருதுகளும் பரிசுகளும் வழங்குகிறோம்.",
+            "Culture & Joy": "கலாசாரமும் மகிழ்ச்சியும்",
+            "Festival & Special Occasion Celebrations": "திருவிழா மற்றும் சிறப்பு நாள் கொண்டாட்டங்கள்",
+            "Organizing inclusive village celebrations including Samathuva Pongal, Diwali, and Children's Day—complete with traditional games, cultural events, and prizes for children and elders.": "சமத்துவப் பொங்கல், தீபாவளி, குழந்தைகள் தினம் உள்ளிட்ட அனைவரையும் உள்ளடக்கிய கிராமக் கொண்டாட்டங்களை பாரம்பரிய விளையாட்டுகள், கலை நிகழ்ச்சிகள் மற்றும் குழந்தைகள், பெரியோர்களுக்கான பரிசுகளுடன் நடத்துகிறோம்.",
+            "Social Justice": "சமூக நீதி",
+            "Honoring Great Leaders": "சிறந்த தலைவர்களுக்கு மரியாதை",
+            "Celebrating the birth anniversaries of Dr. B.R. Ambedkar and Perunthalaivar Kamarajar with inspiring stage programs, speeches, and youth awards that pass forward their ideals of equality and education.": "டாக்டர் பி.ஆர். அம்பேத்கர் மற்றும் பெருந்தலைவர் காமராஜர் பிறந்தநாள்களில் மேடை நிகழ்ச்சிகள், உரைகள், இளைஞர் விருதுகள் மூலம் சமத்துவம் மற்றும் கல்வி குறித்த அவர்களின் கொள்கைகளைப் போற்றுகிறோம்.",
+            "Annual Local Achievers Award": "ஆண்டுதோறும் உள்ளூர் சாதனையாளர் விருது",
+            "Once a year, we invite and honor exemplary local achievers—doctors, police officers, social activists, and community leaders—recognizing their dedicated service with commemorative shields and trophies.": "மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்கள், சமூகத் தலைவர்கள் உள்ளிட்ட சிறந்த உள்ளூர் சாதனையாளர்களை ஆண்டுதோறும் அழைத்து, அவர்களின் அர்ப்பணிப்பான சேவைக்காக நினைவுக் கேடயங்களும் கோப்பைகளும் வழங்கிப் பாராட்டுகிறோம்.",
+            "Events, Impact & Trust Updates": "நிகழ்வுகள், சமூகப் பணி & அறக்கட்டளை தகவல்கள்",
+            "We’ll share confirmed information here as it becomes available.": "உறுதிப்படுத்தப்பட்ட தகவல்கள் கிடைக்கும்போது இங்கே பகிரப்படும்.",
+            "Upcoming Events": "வரவிருக்கும் நிகழ்வுகள்",
+            "No upcoming event dates are published yet. Confirmed dates, venues, and participation details will be posted here.": "வரவிருக்கும் நிகழ்வுகளின் தேதிகள் இன்னும் வெளியிடப்படவில்லை. உறுதிப்படுத்தப்பட்ட தேதிகள், இடங்கள் மற்றும் பங்கேற்பு விவரங்கள் இங்கே பகிரப்படும்.",
+            "Ask about events": "நிகழ்வுகள் பற்றி கேளுங்கள்",
+            "Our Impact": "எங்கள் சமூகப் பணி",
+            "Verified totals for students supported, awards presented, and events held are not available yet. We’ll publish figures with their reporting period after records are confirmed.": "உதவிபெற்ற மாணவர்கள், வழங்கப்பட்ட விருதுகள், நடத்தப்பட்ட நிகழ்வுகள் ஆகியவற்றின் சரிபார்க்கப்பட்ட மொத்த விவரங்கள் தற்போது இல்லை. பதிவுகள் உறுதியானதும் காலப்பகுதியுடன் விவரங்கள் வெளியிடப்படும்.",
+            "Transparency & Trust Details": "வெளிப்படைத்தன்மை & அறக்கட்டளை விவரங்கள்",
+            "Registration details and public financial or activity reports will be added here when confirmed and ready to share.": "பதிவு விவரங்கள் மற்றும் பொதுமக்களுக்கான நிதி அல்லது செயல்பாட்டு அறிக்கைகள் உறுதிப்படுத்தப்பட்டு பகிரத் தயாரானதும் இங்கே சேர்க்கப்படும்.",
+            "For donation enquiries, call the official support number below to confirm the current process. This website does not collect payments.": "நன்கொடை தொடர்பான தகவல்களுக்கு, தற்போதைய நடைமுறையை உறுதிப்படுத்த கீழே உள்ள அதிகாரப்பூர்வ உதவி எண்ணை அழைக்கவும். இந்த இணையதளம் பணம் பெறுவதில்லை.",
+            "தமிழ் தகவல்கள் / Tamil Information": "தமிழ் தகவல்கள்",
+            "Choose தமிழ் from the language menu to read this page in Tamil.": "இந்தப் பக்கத்தைத் தமிழில் படிக்க மொழிப் பட்டியலில் தமிழ் என்பதைத் தேர்ந்தெடுக்கவும்.",
+            "Community Moments & Gallery": "சமூக நிகழ்வுகள் & புகைப்படத் தொகுப்பு",
+            "All": "அனைத்தும்",
+            "Pongal & Festivals": "பொங்கல் & திருவிழாக்கள்",
+            "Ambedkar Jayanthi": "அம்பேத்கர் ஜெயந்தி",
+            "Student Awards": "மாணவர் விருதுகள்",
+            "Award Function": "விருது விழா",
+            "Independence Day": "சுதந்திர தினம்",
+            "Drama": "நாடகம்",
+            "Videos": "காணொளிகள்",
+            "Support, Donate & Connect": "ஆதரவு, நன்கொடை & தொடர்பு",
+            "Your support helps us encourage students, host village festivals, and honor local achievers in Varpattu. Contact our youth group members for coordination and enquiries.": "உங்கள் ஆதரவு மாணவர்களை ஊக்குவிக்கவும், கிராமத் திருவிழாக்களை நடத்தவும், வார்பட்டு சாதனையாளர்களைப் பாராட்டவும் உதவுகிறது. ஒருங்கிணைப்பு மற்றும் விசாரணைகளுக்கு எங்கள் இளைஞர் குழுவைத் தொடர்புகொள்ளுங்கள்.",
+            "Trust Location": "அறக்கட்டளை முகவரி",
+            "Varpattu, Ponnamaravathi, Pudukkottai District, Tamil Nadu": "வார்பட்டு, பொன்னமராவதி, புதுக்கோட்டை மாவட்டம், தமிழ்நாடு",
+            "Email Us": "மின்னஞ்சல் அனுப்புங்கள்",
+            "Follow us on Instagram": "இன்ஸ்டாகிராமில் பின்தொடருங்கள்",
+            "Help / Support & Donations": "உதவி / ஆதரவு & நன்கொடைகள்",
+            "Call Now": "இப்போது அழைக்கவும்",
+            "Copy Number": "எண்ணை நகலெடுக்கவும்",
+            "Youth Group Members / Coordination": "இளைஞர் குழு / ஒருங்கிணைப்பு",
+            "Volunteer or Send an Inquiry": "தன்னார்வலராக இணையுங்கள் அல்லது விசாரிக்கவும்",
+            "Join our initiatives in Varpattu or send a message regarding donations and events.": "வார்பட்டில் எங்கள் பணிகளில் இணையுங்கள் அல்லது நன்கொடைகள், நிகழ்வுகள் குறித்து செய்தி அனுப்புங்கள்.",
+            "Full Name *": "முழுப் பெயர் *",
+            "Phone / Email *": "தொலைபேசி / மின்னஞ்சல் *",
+            "Purpose": "காரணம்",
+            "Support / Donate for Events & Prizes": "நிகழ்வுகள் மற்றும் பரிசுகளுக்கு ஆதரவு / நன்கொடை",
+            "Join as a Youth Volunteer": "இளைஞர் தன்னார்வலராக இணையுங்கள்",
+            "Student Award (10th / +2) Inquiry": "மாணவர் விருது (10ஆம் வகுப்பு / +2) விசாரணை",
+            "General Inquiry / Community Connect": "பொதுவான விசாரணை / சமூகத் தொடர்பு",
+            "Message *": "செய்தி *",
+            "Submit Message": "செய்தியை அனுப்புங்கள்",
+            "This form is processed by FormSubmit and sends your message to the trust’s contact email. Your details are used to respond to your enquiry; please do not include banking, payment, or government ID information.": "இந்தப் படிவம் FormSubmit மூலம் செயல்படுத்தப்பட்டு, உங்கள் செய்தியை அறக்கட்டளையின் மின்னஞ்சலுக்கு அனுப்புகிறது. உங்கள் விசாரணைக்கு பதிலளிக்க விவரங்கள் பயன்படுத்தப்படும். வங்கி, பணப்பரிவர்த்தனை அல்லது அரசு அடையாள அட்டை விவரங்களைச் சேர்க்க வேண்டாம்.",
+            "Yaminini Panpattu Maiyam": "யாமினி பண்பாட்டு மையம்",
+            "Founded in 2015 (நிறுவப்பட்டது: 2015)": "2015-ல் தொடங்கப்பட்டது",
+            "Instagram": "இன்ஸ்டாகிராம்",
+            "© 2026 Yaminini Panpattu Maiyam, Varpattu. All rights reserved.": "© 2026 யாமினி பண்பாட்டு மையம், வார்பட்டு. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
+            "Toggle Menu": "பட்டியலைத் திற / மூட",
+            "Choose language": "மொழியைத் தேர்ந்தெடுக்கவும்",
+            "Yaminini Panpattu Maiyam logo": "யாமினி பண்பாட்டு மையத்தின் சின்னம்",
+            "Visit Yaminini Panpattu Maiyam on Instagram": "யாமினி பண்பாட்டு மையத்தின் இன்ஸ்டாகிராம் பக்கத்தைப் பாருங்கள்",
+            "Back to top": "மேலே செல்லுங்கள்",
+            "Close Preview": "முன்னோட்டத்தை மூடுங்கள்",
+            "Please complete all required fields marked with *.": "* குறியிட்ட அனைத்து கட்டாயப் புலங்களையும் நிரப்பவும்.",
+            "Your name": "உங்கள் பெயர்",
+            "Phone or email": "தொலைபேசி அல்லது மின்னஞ்சல்",
+            "Write your message here...": "உங்கள் செய்தியை இங்கே எழுதுங்கள்...",
+            "Community Function Video": "சமூக நிகழ்ச்சி காணொளி",
+            "A video moment from a Yaminini Panpattu Maiyam community program.": "யாமினி பண்பாட்டு மையத்தின் சமூக நிகழ்ச்சியின் காணொளி.",
+            "Cultural Program Video": "கலை நிகழ்ச்சி காணொளி",
+            "Cultural activities and performances recorded during a trust program.": "அறக்கட்டளை நிகழ்ச்சியில் பதிவு செய்யப்பட்ட கலாசாரச் செயல்பாடுகளும் கலை நிகழ்ச்சிகளும்.",
+            "Community Award Felicitation": "சமூக சாதனையாளர் பாராட்டு",
+            "Community achievers receiving honors and awards together on stage.": "சமூக சாதனையாளர்கள் மேடையில் விருதுகளையும் பாராட்டுகளையும் பெறுகின்றனர்.",
+            "Student Award Ceremony": "மாணவர் விருது விழா",
+            "Students and volunteers gathered for the award ceremony and group felicitation.": "விருது விழா மற்றும் குழுப் பாராட்டு நிகழ்ச்சிக்காக மாணவர்களும் தன்னார்வலர்களும் கூடினர்.",
+            "Prize Distribution Moment": "பரிசு வழங்கும் தருணம்",
+            "Participants receiving certificates and prizes during the community function.": "சமூக நிகழ்ச்சியில் பங்கேற்பாளர்கள் சான்றிதழ்களையும் பரிசுகளையும் பெறுகின்றனர்.",
+            "Award Group Presentation": "விருது பெற்றோர் குழுப் படம்",
+            "Award recipients standing together with organizers and community members.": "விருது பெற்றவர்கள் ஏற்பாட்டாளர்கள் மற்றும் சமூக உறுப்பினர்களுடன் நிற்கின்றனர்.",
+            "Independence Day Flag Hoisting": "சுதந்திர தினக் கொடியேற்றம்",
+            "Flag hoisting and community participation during the Independence Day celebration.": "சுதந்திர தினக் கொண்டாட்டத்தில் கொடியேற்றமும் சமூகப் பங்கேற்பும்.",
+            "Independence Day Gathering": "சுதந்திர தினக் கூட்டம்",
+            "Villagers and students gathered around the national flag with pride.": "கிராம மக்களும் மாணவர்களும் தேசியக் கொடியைச் சுற்றி பெருமையுடன் கூடினர்.",
+            "Independence Day Stage Program": "சுதந்திர தின மேடை நிகழ்ச்சி",
+            "Independence Day stage program featuring community members and young participants.": "சமூக உறுப்பினர்களும் இளைஞர்களும் பங்கேற்ற சுதந்திர தின மேடை நிகழ்ச்சி.",
+            "Drama Costume Presentation": "நாடக உடை அலங்காரம்",
+            "Young performers in traditional costumes presenting a cultural drama.": "பாரம்பரிய உடையில் இளம் கலைஞர்கள் பண்பாட்டு நாடகத்தை வழங்குகின்றனர்.",
+            "Drama Character: Warriors": "நாடகப் பாத்திரங்கள்: வீரர்கள்",
+            "Children and youth performing as traditional warrior characters.": "குழந்தைகளும் இளைஞர்களும் பாரம்பரிய வீரர் பாத்திரங்களில் நடிக்கின்றனர்.",
+            "Drama Performance": "நாடக நிகழ்ச்சி",
+            "A stage performance by the youth cultural drama team.": "இளைஞர் பண்பாட்டு நாடகக் குழுவின் மேடை நிகழ்ச்சி.",
+            "Traditional Drama Ensemble": "பாரம்பரிய நாடகக் குழு",
+            "Drama performers and traditional stage characters in costume.": "நாடகக் கலைஞர்களும் பாரம்பரிய மேடைப் பாத்திரங்களும் உடையணிந்து உள்ளனர்.",
+            "Drama Rehearsal": "நாடக ஒத்திகை",
+            "A cultural drama rehearsal with performers on the event stage.": "நிகழ்ச்சி மேடையில் கலைஞர்களுடன் பண்பாட்டு நாடக ஒத்திகை.",
+            "Ambedkar Jayanthi Speech": "அம்பேத்கர் ஜெயந்தி உரை",
+            "A youth speaker addressing the Ambedkar Jayanthi stage program.": "அம்பேத்கர் ஜெயந்தி மேடை நிகழ்ச்சியில் இளைஞர் உரையாற்றுகிறார்.",
+            "Ambedkar Jayanthi Address": "அம்பேத்கர் ஜெயந்தி நிகழ்ச்சி",
+            "Community members participating in the social justice memorial program.": "சமூக நீதி நினைவு நிகழ்ச்சியில் சமூக உறுப்பினர்கள் பங்கேற்கின்றனர்.",
+            "Ambedkar Jayanthi Children & Elders": "அம்பேத்கர் ஜெயந்தியில் குழந்தைகளும் பெரியோர்களும்",
+            "Children and elders gathering for the Ambedkar Jayanthi celebration.": "அம்பேத்கர் ஜெயந்திக் கொண்டாட்டத்திற்காக குழந்தைகளும் பெரியோர்களும் கூடுகின்றனர்.",
+            "Samathuva Pongal Cooking": "சமத்துவப் பொங்கல் சமையல்",
+            "Families and women of Varpattu cooking Pongal together in clay pots over open woodfires in unity and celebration.": "ஒற்றுமையுடனும் மகிழ்ச்சியுடனும் வார்பட்டு குடும்பங்களும் பெண்களும் விறகு அடுப்பில் மண்பானைகளில் பொங்கல் சமைக்கின்றனர்.",
+            "Village Group Celebration & Sugarcane": "கரும்புடன் கிராமக் கொண்டாட்டம்",
+            "Generations of Varpattu gathering proudly in front of the festival banner framed by tall sugarcane.": "உயரமான கரும்புகளால் அலங்கரிக்கப்பட்ட திருவிழா பதாகையின் முன் வார்பட்டு தலைமுறையினர் பெருமையுடன் கூடினர்.",
+            "Dr. B.R. Ambedkar Jayanthi Stage": "டாக்டர் பி.ஆர். அம்பேத்கர் ஜெயந்தி மேடை",
+            "Evening stage program with youth volunteers, students, and elders honoring equality and social justice.": "சமத்துவம் மற்றும் சமூக நீதியைப் போற்றும் இளைஞர் தன்னார்வலர்கள், மாணவர்கள், பெரியோர்கள் பங்கேற்ற மாலை மேடை நிகழ்ச்சி.",
+            "Stage Honors & Shields": "மேடைப் பாராட்டும் கேடயங்களும்",
+            "Presenting shields and trophies to dedicated local achievers including doctors, police officers, and social activists.": "மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்கள் உள்ளிட்ட அர்ப்பணிப்பான உள்ளூர் சாதனையாளர்களுக்கு கேடயங்களும் கோப்பைகளும் வழங்கப்படுகின்றன.",
+            "Prize Distribution to Children": "குழந்தைகளுக்குப் பரிசுகள் வழங்குதல்",
+            "Encouraging children and families with thoughtful gifts, household items, and stationery during Children's Day & Pongal.": "குழந்தைகள் தினம் மற்றும் பொங்கலின்போது குழந்தைகளுக்கும் குடும்பங்களுக்கும் பரிசுகள், வீட்டுப் பொருட்கள், எழுதுபொருட்கள் வழங்கி ஊக்குவிக்கிறோம்.",
+            "10th & +2 Student Felicitation": "10ஆம் வகுப்பு மற்றும் +2 மாணவர் பாராட்டு",
+            "Honoring top-scoring SSLC (10th) and HSC (+2) students on stage to motivate academic excellence across Varpattu.": "வார்பட்டு மாணவர்கள் கல்வியில் சிறந்து விளங்க ஊக்கமளிக்க, SSLC (10ஆம் வகுப்பு), HSC (+2) தேர்வுகளில் அதிக மதிப்பெண் பெற்ற மாணவர்களை மேடையில் பாராட்டுகிறோம்.",
+            "Copied!": "நகலெடுக்கப்பட்டது!"
+        };
+
+        const languageSelect = document.getElementById('language-select');
+        let currentLanguage = 'en';
+        try {
+            currentLanguage = localStorage.getItem('ypm-language') === 'ta' ? 'ta' : 'en';
+        } catch (error) {
+            console.error('Unable to read the saved language preference.', error);
+        }
+
+        function normalizeTranslationKey(text) {
+            return text.replace(/\s+/g, ' ').trim();
+        }
+
+        function applyLanguage(language) {
+            currentLanguage = language;
+            document.documentElement.lang = language;
+            languageSelect.value = language;
+            document.title = language === 'ta'
+                ? 'யாமினி பண்பாட்டு மையம் — வார்பட்டு, பொன்னமராவதி'
+                : 'Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம் — Varpattu, Ponnamaravathi';
+
+            const textSelector = 'h1, h2, h3, h4, p, span, a, button, label, option';
+            const elements = [...document.querySelectorAll(textSelector)];
+
+            if (language === 'en') {
+                elements.forEach((element) => {
+                    if (element.dataset.originalMarkup) {
+                        element.innerHTML = element.dataset.originalMarkup;
+                    }
+                });
+            } else {
+                elements.forEach((element) => {
+                    const key = normalizeTranslationKey(element.textContent);
+                    const translation = tamilTranslations[key];
+                    if (!translation) return;
+
+                    const hasTranslatedChild = [...element.querySelectorAll(textSelector)]
+                        .some(child => tamilTranslations[normalizeTranslationKey(child.textContent)]);
+                    if (hasTranslatedChild) return;
+
+                    if (!element.dataset.originalMarkup) {
+                        element.dataset.originalMarkup = element.innerHTML;
+                    }
+                    if (element.querySelector('svg')) {
+                        const textNodes = [...element.childNodes].filter(node => node.nodeType === Node.TEXT_NODE);
+                        if (textNodes.length) {
+                            textNodes[0].textContent = ` ${translation}`;
+                            textNodes.slice(1).forEach(node => { node.textContent = ''; });
+                        } else {
+                            element.append(document.createTextNode(translation));
+                        }
+                    } else {
+                        element.textContent = translation;
+                    }
+                });
+            }
+
+            [
+                ['placeholder', 'originalPlaceholder'],
+                ['aria-label', 'originalAriaLabel'],
+                ['alt', 'originalAlt']
+            ].forEach(([attribute, originalKey]) => {
+                document.querySelectorAll(`[${attribute}]`).forEach((element) => {
+                    if (!element.dataset[originalKey]) {
+                        element.dataset[originalKey] = element.getAttribute(attribute);
+                    }
+                    const original = element.dataset[originalKey];
+                    element.setAttribute(attribute, language === 'ta' ? (tamilTranslations[original] || original) : original);
+                });
+            });
+
+            renderGallery();
+            try {
+                localStorage.setItem('ypm-language', language);
+            } catch (error) {
+                console.error('Unable to save the language preference.', error);
+            }
+        }
+
+        languageSelect.addEventListener('change', () => applyLanguage(languageSelect.value));
+
         // 1. Mobile Menu Toggle
         const mobileBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
@@ -707,7 +949,7 @@
                 document.execCommand('copy');
                 const span = btn.querySelector('span');
                 const original = span.textContent;
-                span.textContent = 'Copied!';
+                span.textContent = currentLanguage === 'ta' ? tamilTranslations['Copied!'] : 'Copied!';
                 setTimeout(() => { span.textContent = original; }, 1800);
             } catch (err) {
                 console.error('Copy failed', err);
@@ -890,14 +1132,14 @@
                                        <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
                                    </span>
                                </div>`
-                            : `<img src="${item.image}" alt="${item.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`}
+                            : `<img src="${item.image}" alt="${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`}
                         <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ivory/95 text-maroon text-[11px] font-bold uppercase tracking-wider shadow-sm">
-                            ${item.category}
+                                        ${currentLanguage === 'ta' ? (tamilTranslations[item.category] || item.category) : item.category}
                         </span>
                     </div>
                     <div class="p-5 flex-1">
-                        <h3 class="font-serif text-lg font-bold text-maroon mb-1.5 group-hover:text-gold transition-colors">${item.title}</h3>
-                        <p class="text-xs sm:text-sm text-charcoal/75 leading-relaxed">${item.desc}</p>
+                                    <h3 class="font-serif text-lg font-bold text-maroon mb-1.5 group-hover:text-gold transition-colors">${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}</h3>
+                                    <p class="text-xs sm:text-sm text-charcoal/75 leading-relaxed">${currentLanguage === 'ta' ? (tamilTranslations[item.desc] || item.desc) : item.desc}</p>
                     </div>
                 </div>
             `).join('');
@@ -925,10 +1167,10 @@
             document.getElementById('lightbox-art').className = `h-64 flex items-center justify-center overflow-hidden bg-charcoal/10`;
             document.getElementById('lightbox-art').innerHTML = item.mediaType === 'video'
                 ? `<video src="${item.image}" controls autoplay playsinline preload="metadata" class="w-full h-full object-contain bg-charcoal"></video>`
-                : `<img src="${item.image}" alt="${item.title}" class="w-full h-full object-contain">`;
-            document.getElementById('lightbox-cat').textContent = item.category;
-            document.getElementById('lightbox-title').textContent = item.title;
-            document.getElementById('lightbox-desc').textContent = item.desc;
+                : `<img src="${item.image}" alt="${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}" class="w-full h-full object-contain">`;
+            document.getElementById('lightbox-cat').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.category] || item.category) : item.category;
+            document.getElementById('lightbox-title').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title;
+            document.getElementById('lightbox-desc').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.desc] || item.desc) : item.desc;
             lightboxModal.classList.remove('hidden');
             lightboxModal.classList.add('flex');
         };
@@ -961,11 +1203,15 @@
             if (!name || !contact || !message) {
                 e.preventDefault();
                 feedback.className = 'rounded-xl p-3.5 text-sm font-medium bg-red-50 text-red-700 border border-red-200';
-                feedback.textContent = 'Please complete all required fields marked with *.';
+                feedback.textContent = currentLanguage === 'ta'
+                    ? tamilTranslations['Please complete all required fields marked with *.']
+                    : 'Please complete all required fields marked with *.';
                 feedback.classList.remove('hidden');
                 return;
             }
         });
+
+        applyLanguage(currentLanguage);
     </script>
 </body>
 </html>
