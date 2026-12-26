@@ -516,23 +516,28 @@
                         <h3 class="font-serif text-2xl font-bold text-maroon mb-1">Volunteer or Send an Inquiry</h3>
                         <p class="text-sm text-charcoal/70 mb-6">Join our initiatives in Varpattu or send a message regarding donations and events.</p>
 
-                        <form id="contact-form" class="space-y-4" novalidate>
+                        <form id="contact-form" action="https://formsubmit.co/dcom75725@gmail.com" method="POST" class="space-y-4" novalidate>
+                            <input type="hidden" name="_subject" value="New Yaminini Panpattu Maiyam website inquiry">
+                            <input type="hidden" name="_template" value="table">
+                            <input type="hidden" name="_captcha" value="false">
+                            <input type="text" name="_honey" tabindex="-1" autocomplete="off"
+                                   class="hidden" aria-hidden="true">
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
                                     <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Full Name *</label>
-                                    <input type="text" id="c-name" required placeholder="Your name"
+                                    <input type="text" id="c-name" name="name" required placeholder="Your name"
                                            class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
                                 </div>
                                 <div>
                                     <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Phone / Email *</label>
-                                    <input type="text" id="c-contact" required placeholder="Phone or email"
+                                    <input type="text" id="c-contact" name="phone_or_email" required placeholder="Phone or email"
                                            class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
                                 </div>
                             </div>
 
                             <div>
                                 <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Purpose</label>
-                                <select id="c-interest" class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
+                                <select id="c-interest" name="purpose" class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
                                     <option>Support / Donate for Events &amp; Prizes</option>
                                     <option>Join as a Youth Volunteer</option>
                                     <option>Student Award (10th / +2) Inquiry</option>
@@ -542,7 +547,7 @@
 
                             <div>
                                 <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Message *</label>
-                                <textarea id="c-message" rows="4" required placeholder="Write your message here..."
+                                <textarea id="c-message" name="message" rows="4" required placeholder="Write your message here..."
                                           class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon resize-none"></textarea>
                             </div>
 
@@ -882,22 +887,17 @@
         const contactForm = document.getElementById('contact-form');
         const feedback = document.getElementById('contact-feedback');
         contactForm.addEventListener('submit', (e) => {
-            e.preventDefault();
             const name = document.getElementById('c-name').value.trim();
             const contact = document.getElementById('c-contact').value.trim();
             const message = document.getElementById('c-message').value.trim();
 
             if (!name || !contact || !message) {
+                e.preventDefault();
                 feedback.className = 'rounded-xl p-3.5 text-sm font-medium bg-red-50 text-red-700 border border-red-200';
                 feedback.textContent = 'Please complete all required fields marked with *.';
                 feedback.classList.remove('hidden');
                 return;
             }
-
-            feedback.className = 'rounded-xl p-3.5 text-sm font-medium bg-emerald-50 text-emerald-800 border border-emerald-200';
-            feedback.textContent = `Vanakkam ${name}! Thank you for reaching out to Yaminini Panpattu Maiyam, Varpattu. Our team will contact you soon.`;
-            feedback.classList.remove('hidden');
-            contactForm.reset();
         });
     </script>
 </body>
