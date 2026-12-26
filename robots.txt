@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/sitemap.xml
