@@ -3,1211 +3,794 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம் — Varpattu, Ponnamaravathi</title>
-    <meta name="description" content="Yaminini Panpattu Maiyam is a community cultural trust in Varpattu supporting student education, village celebrations, achiever awards, drama and social causes.">
-    <meta name="theme-color" content="#0B1F3A">
-    <meta property="og:type" content="website">
-    <meta property="og:title" content="Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம்">
-    <meta property="og:description" content="Education, culture, festivals, awards and community service in Varpattu since 2015.">
-    <meta property="og:image" content="https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg">
-    <link rel="canonical" href="https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/">
-    <meta name="format-detection" content="telephone=yes">
+    <title>Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம்</title>
+    <meta name="description" content="Yaminini Panpattu Maiyam is a community cultural trust in Varpattu supporting education, festivals, achiever awards and social causes.">
+    <meta name="theme-color" content="#13768a">
     <link rel="icon" type="image/jpeg" href="WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg">
-    <link rel="apple-touch-icon" href="WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg">
-
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "NGO",
-      "name": "Yaminini Panpattu Maiyam",
-      "alternateName": "யாமினி பண்பாட்டு மையம்",
-      "url": "https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/",
-      "logo": "https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg",
-      "image": "https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg",
-      "telephone": "+91-80566-91193",
-      "email": "dcom75725@gmail.com",
-      "sameAs": [
-        "https://www.instagram.com/yam.ini1404/"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Varpattu",
-        "addressRegion": "Tamil Nadu",
-        "addressCountry": "IN"
-      },
-      "areaServed": {
-        "@type": "AdministrativeArea",
-        "name": "Ponnamaravathi, Pudukkottai District, Tamil Nadu"
-      },
-      "contactPoint": [
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-80566-91193",
-          "contactType": "Support and donations",
-          "areaServed": "IN",
-          "availableLanguage": ["Tamil", "English"]
-        },
-        {
-          "@type": "ContactPoint",
-          "telephone": "+91-97884-57022",
-          "contactType": "Youth group coordination",
-          "areaServed": "IN",
-          "availableLanguage": ["Tamil", "English"]
-        }
-      ],
-      "foundingDate": "2015"
-    }
-    </script>
-
-    <!-- Google Fonts: Noto Sans Tamil, Playfair Display & Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        maroon: {
-                            DEFAULT: '#0B1F3A',
-                            dark: '#07162C',
-                            light: '#1E4F8A'
-                        },
-                        gold: {
-                            DEFAULT: '#69B5E8',
-                            light: '#A8D6F6',
-                            soft: '#EAF6FF'
-                        },
-                        ivory: {
-                            DEFAULT: '#FFFFFF',
-                            dark: '#F3F7FB'
-                        },
-                        charcoal: '#1F2937',
-                        leaf: '#69B5E8'
-                    },
-                    fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
-                        sans: ['"Poppins"', 'system-ui', 'sans-serif'],
-                        tamil: ['"Noto Sans Tamil"', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
+        :root {
+            --teal: #16798a;
+            --teal-dark: #0d5f70;
+            --teal-deep: #144f5c;
+            --coral: #f28a64;
+            --coral-dark: #d96d49;
+            --cream: #fffaf5;
+            --ink: #24343a;
+            --muted: #68777c;
+            --line: #dde8e9;
+            --white: #ffffff;
+        }
+        * { box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
         body {
-            background-color: #FFFFFF;
-            color: #1F2937;
-            font-family: 'Poppins', system-ui, sans-serif;
+            margin: 0;
+            color: var(--ink);
+            background: var(--cream);
+            font-family: "Poppins", "Noto Sans Tamil", system-ui, sans-serif;
             overflow-x: hidden;
         }
-
-        /* Subtle Kolam-inspired dot grid background */
-        .bg-kolam {
-            background-image:
-                radial-gradient(rgba(105, 181, 232, 0.25) 1.5px, transparent 1.5px),
-                radial-gradient(rgba(11, 31, 58, 0.08) 1.5px, transparent 1.5px);
-            background-size: 28px 28px;
-            background-position: 0 0, 14px 14px;
+        body.ta, body.ta * {
+            font-family: "Noto Sans Tamil", "Poppins", system-ui, sans-serif;
         }
-
-        /* Hero rich gradient */
-        .hero-bg {
-            background: linear-gradient(135deg, #07162C 0%, #0B1F3A 55%, #1E4F8A 100%);
+        img { max-width: 100%; display: block; }
+        a { color: inherit; text-decoration: none; }
+        button, select, input, textarea { font: inherit; }
+        .container { width: min(1120px, calc(100% - 40px)); margin-inline: auto; }
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            min-height: 31px;
+            margin-bottom: 14px;
+            padding: 7px 14px;
+            border: 1px solid #ffd4c4;
+            border-radius: 999px;
+            color: var(--coral-dark);
+            background: #fff7f2;
+            font-size: 11px;
+            font-weight: 800;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
         }
-
-        /* Decorative Kolam divider */
-        .kolam-divider {
-            display: flex;
+        .section { position: relative; padding: 92px 0; }
+        .section-title {
+            margin: 0 0 18px;
+            color: var(--teal);
+            font-size: clamp(34px, 4vw, 52px);
+            line-height: 1.12;
+            letter-spacing: -1.5px;
+        }
+        .section-copy {
+            max-width: 650px;
+            color: var(--muted);
+            font-size: 15px;
+            line-height: 1.9;
+        }
+        .btn {
+            display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 0.75rem;
+            gap: 10px;
+            min-height: 48px;
+            padding: 12px 20px;
+            border: 0;
+            border-radius: 999px;
+            color: var(--white);
+            background: linear-gradient(135deg, #188092, #0e6877);
+            box-shadow: 0 12px 24px rgba(13,95,112,.18);
+            font-size: 14px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: transform .2s, box-shadow .2s;
         }
-        .kolam-divider::before,
-        .kolam-divider::after {
-            content: '';
-            height: 1.5px;
-            width: 56px;
-            background: linear-gradient(90deg, transparent, #69B5E8, transparent);
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 16px 28px rgba(13,95,112,.24); }
+        .btn-coral {
+            background: linear-gradient(135deg, var(--coral), var(--coral-dark));
+            box-shadow: 0 12px 24px rgba(217,109,73,.18);
+        }
+        .btn-arrow {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: rgba(255,255,255,.18);
+            display: grid;
+            place-items: center;
         }
 
-        .modal-backdrop {
-            backdrop-filter: blur(5px);
+        /* Header */
+        .site-header {
+            position: sticky;
+            z-index: 50;
+            top: 0;
+            height: 96px;
+            border-bottom: 1px solid #f2ece6;
+            background: rgba(255,250,245,.96);
+            backdrop-filter: blur(14px);
+        }
+        .nav-wrap { height: 96px; display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+        .brand { display: flex; align-items: center; gap: 11px; min-width: 220px; }
+        .brand-logo {
+            width: 52px;
+            height: 52px;
+            border: 2px solid #dcecf0;
+            border-radius: 50%;
+            object-fit: cover;
+            background: white;
+        }
+        .brand-name {
+            color: var(--coral);
+            font-size: 15px;
+            font-weight: 800;
+            line-height: 1.15;
+        }
+        .brand-tamil { display: block; margin-top: 3px; color: var(--teal); font-size: 10px; font-weight: 700; }
+        .nav { display: flex; align-items: center; gap: 25px; }
+        .nav a { color: #466269; font-size: 13px; font-weight: 600; }
+        .nav a:hover { color: var(--teal); }
+        .nav-actions { display: flex; align-items: center; gap: 10px; }
+        .language-select {
+            height: 42px;
+            border: 1px solid #d9e6e8;
+            border-radius: 10px;
+            color: var(--teal-dark);
+            background: white;
+            padding: 0 10px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .header-donate { min-height: 44px; padding-inline: 18px; }
+        .menu-button { display: none; width: 42px; height: 42px; border: 0; border-radius: 10px; background: #edf4f4; color: var(--teal); cursor: pointer; }
+
+        /* Hero */
+        .hero { position: relative; min-height: 590px; display: flex; align-items: center; background: linear-gradient(135deg, #fffdf9 0%, #fffaf5 100%); }
+        .hero::before, .section-dots::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            background-image: radial-gradient(#dbe6e7 1.4px, transparent 1.4px);
+            background-size: 32px 32px;
+            opacity: .45;
+            mask-image: linear-gradient(90deg, #000 0, transparent 38%, transparent 62%, #000 100%);
+        }
+        .hero-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 58px; }
+        .hero h1 { margin: 0 0 18px; color: var(--teal); font-size: clamp(48px, 6vw, 74px); line-height: 1.02; letter-spacing: -3px; }
+        .hero h1 span { display: block; color: var(--coral); font-size: clamp(30px, 3.5vw, 45px); letter-spacing: -1.5px; }
+        .hero-copy { max-width: 560px; margin: 0 0 28px; color: var(--muted); font-size: 16px; line-height: 1.85; }
+        .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+        .hero-visual { position: relative; min-height: 440px; }
+        .hero-photo {
+            position: absolute;
+            right: 18px;
+            bottom: 18px;
+            width: 82%;
+            height: 390px;
+            border-radius: 34px;
+            object-fit: cover;
+            box-shadow: 0 24px 50px rgba(16,79,91,.16);
+        }
+        .hero-frame {
+            position: absolute;
+            z-index: 2;
+            left: 0;
+            bottom: 0;
+            width: 82%;
+            height: 390px;
+            border: 2px solid rgba(242,138,100,.7);
+            border-radius: 34px;
+            transform: translate(-18px, 18px);
+        }
+        .hero-card {
+            position: absolute;
+            z-index: 3;
+            right: -10px;
+            bottom: 50px;
+            width: 190px;
+            padding: 15px;
+            border: 1px solid #f1dfd5;
+            border-radius: 16px;
+            background: rgba(255,255,255,.96);
+            box-shadow: 0 16px 35px rgba(16,79,91,.14);
+        }
+        .hero-card strong { display: block; color: var(--teal); font-size: 30px; }
+        .hero-card span { color: var(--muted); font-size: 12px; }
+
+        /* Mission */
+        .mission { background: var(--white); }
+        .mission-grid { display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 68px; }
+        .mission-image {
+            height: 390px;
+            border-radius: 24px;
+            object-fit: cover;
+            box-shadow: 0 18px 38px rgba(22,121,138,.12);
         }
 
-        html[lang="ta"] body,
-        html[lang="ta"] .font-serif {
-            font-family: "Noto Sans Tamil", sans-serif;
+        /* Impact strip */
+        .impact { background: var(--cream); }
+        .impact-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+        .impact-card {
+            position: relative;
+            min-height: 240px;
+            padding: 28px 22px 22px;
+            border: 1px solid #edf0ef;
+            border-top: 4px solid var(--teal);
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 12px 28px rgba(19,118,138,.07);
+            text-align: center;
+        }
+        .impact-card:nth-child(even) { border-top-color: var(--coral); }
+        .impact-icon {
+            width: 64px;
+            height: 64px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            display: grid;
+            place-items: center;
+            color: var(--teal);
+            background: #edf7f7;
+            font-size: 28px;
+        }
+        .impact-card h3 { margin: 0 0 10px; color: var(--teal); font-size: 17px; }
+        .impact-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+        .impact-card::before, .impact-card::after {
+            content: "";
+            position: absolute;
+            width: 20px;
+            height: 20px;
+            border-radius: 4px;
+        }
+        .impact-card::before { top: -4px; right: -4px; border-top: 3px solid var(--coral); border-right: 3px solid var(--coral); }
+        .impact-card::after { bottom: -4px; left: -4px; border-bottom: 3px solid var(--teal); border-left: 3px solid var(--teal); }
+
+        /* Showcase */
+        .showcase {
+            position: relative;
+            overflow: hidden;
+            background: linear-gradient(145deg, #1f7180, #124d5a);
+            color: white;
+        }
+        .showcase::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-image: radial-gradient(rgba(255,255,255,.75) 1.3px, transparent 1.3px);
+            background-size: 180px 150px;
+            opacity: .65;
+        }
+        .showcase-grid { position: relative; z-index: 1; display: grid; grid-template-columns: .95fr 1.05fr; align-items: center; gap: 70px; }
+        .showcase-image {
+            width: 100%;
+            height: 390px;
+            border: 10px solid rgba(255,255,255,.05);
+            border-radius: 28px;
+            object-fit: cover;
+            box-shadow: 0 20px 44px rgba(5,40,48,.25);
+        }
+        .showcase .eyebrow { border: 0; color: #ffd3b7; background: rgba(242,138,100,.18); }
+        .showcase h2 { margin: 0 0 16px; color: white; font-size: clamp(38px, 4vw, 54px); line-height: 1.1; }
+        .showcase p { color: rgba(255,255,255,.78); font-size: 14px; line-height: 1.9; }
+
+        /* Story and activities */
+        .story-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 70px; }
+        .story-image-wrap { position: relative; }
+        .story-image {
+            height: 440px;
+            width: 92%;
+            border-radius: 25px;
+            object-fit: cover;
+        }
+        .story-image-wrap::after {
+            content: "";
+            position: absolute;
+            z-index: -1;
+            right: 0;
+            bottom: -18px;
+            width: 92%;
+            height: 440px;
+            border: 2px solid #f3b49a;
+            border-radius: 25px;
+        }
+        .activities-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 42px; }
+        .activity-card {
+            display: grid;
+            grid-template-columns: 72px 1fr;
+            gap: 18px;
+            min-height: 190px;
+            padding: 26px;
+            border: 1px solid #edf0ef;
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 12px 28px rgba(19,118,138,.06);
+        }
+        .activity-icon {
+            width: 72px;
+            height: 72px;
+            border-radius: 18px;
+            display: grid;
+            place-items: center;
+            color: white;
+            background: linear-gradient(135deg, var(--teal), #55a7b1);
+            font-size: 30px;
+        }
+        .activity-card h3 { margin: 3px 0 8px; color: var(--teal); font-size: 17px; }
+        .activity-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.75; }
+
+        /* Gallery */
+        .gallery { background: #edf8f9; }
+        .gallery-head { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+        .filter-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px; }
+        .filter-button {
+            border: 1px solid #d6e4e5;
+            border-radius: 999px;
+            color: var(--teal);
+            background: white;
+            padding: 9px 14px;
+            font-size: 12px;
+            font-weight: 700;
+            cursor: pointer;
+        }
+        .filter-button.active { color: white; border-color: var(--teal); background: var(--teal); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+        .gallery-card {
+            overflow: hidden;
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 12px 28px rgba(19,118,138,.08);
+            cursor: pointer;
+        }
+        .gallery-card img, .gallery-card video { width: 100%; height: 220px; object-fit: cover; }
+        .gallery-card-body { padding: 18px; }
+        .gallery-card h3 { margin: 0 0 6px; color: var(--teal); font-size: 15px; }
+        .gallery-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
+
+        /* Contact */
+        .contact { background: white; }
+        .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; }
+        .contact-card {
+            display: flex;
+            gap: 14px;
+            margin-top: 14px;
+            padding: 16px;
+            border: 1px solid #edf0ef;
+            border-radius: 14px;
+            background: var(--cream);
+        }
+        .contact-card-icon { width: 44px; height: 44px; flex: none; border-radius: 50%; display: grid; place-items: center; color: white; background: var(--teal); }
+        .contact-card strong { display: block; color: var(--teal); font-size: 13px; }
+        .contact-card span { color: var(--muted); font-size: 12px; }
+        .contact-form { padding: 30px; border: 1px solid #edf0ef; border-radius: 24px; background: var(--cream); box-shadow: 0 16px 36px rgba(19,118,138,.08); }
+        .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+        .field { margin-bottom: 14px; }
+        .field label { display: block; margin-bottom: 7px; color: #3f5c61; font-size: 12px; font-weight: 700; }
+        .field input, .field select, .field textarea {
+            width: 100%;
+            border: 1px solid #dce6e7;
+            border-radius: 10px;
+            color: var(--ink);
+            background: white;
+            padding: 12px 13px;
+            outline: none;
+        }
+        .field textarea { min-height: 110px; resize: vertical; }
+        .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 3px rgba(22,121,138,.08); }
+
+        /* Footer */
+        .footer { padding: 64px 0 24px; color: rgba(255,255,255,.78); background: var(--teal-deep); }
+        .footer-grid { display: grid; grid-template-columns: 1.4fr .6fr .8fr; gap: 50px; }
+        .footer h3 { margin: 0 0 12px; color: white; font-size: 18px; }
+        .footer p, .footer a { font-size: 12px; line-height: 1.9; }
+        .footer-links { display: grid; gap: 7px; }
+        .footer-bottom { display: flex; justify-content: space-between; margin-top: 40px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,.12); font-size: 11px; }
+
+        .back-top {
+            position: fixed;
+            z-index: 40;
+            right: 18px;
+            bottom: 18px;
+            width: 46px;
+            height: 46px;
+            border: 0;
+            border-radius: 50%;
+            color: white;
+            background: var(--teal);
+            box-shadow: 0 10px 24px rgba(13,95,112,.25);
+            opacity: 0;
+            pointer-events: none;
+            transition: .2s;
+            cursor: pointer;
+        }
+        .back-top.visible { opacity: 1; pointer-events: auto; }
+
+        @media (max-width: 980px) {
+            .nav { display: none; position: absolute; top: 96px; left: 0; right: 0; padding: 18px 20px 22px; border-bottom: 1px solid #e8eeee; background: white; }
+            .nav.open { display: grid; gap: 12px; }
+            .menu-button { display: grid; place-items: center; }
+            .header-donate { display: none; }
+            .hero-grid, .mission-grid, .showcase-grid, .story-grid, .contact-grid { grid-template-columns: 1fr; }
+            .hero { padding: 70px 0; }
+            .hero-grid { gap: 44px; }
+            .hero-visual { min-height: 400px; }
+            .hero-photo, .hero-frame { height: 360px; }
+            .mission-grid { gap: 38px; }
+            .mission-image { order: -1; }
+            .impact-grid { grid-template-columns: repeat(2, 1fr); }
+            .showcase-grid { gap: 38px; }
+            .showcase-image { height: 350px; }
+            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 640px) {
+            .container { width: min(100% - 28px, 1120px); }
+            .site-header, .nav-wrap { height: 78px; }
+            .nav { top: 78px; }
+            .brand { min-width: 0; }
+            .brand-logo { width: 44px; height: 44px; }
+            .brand-name { max-width: 150px; font-size: 12px; }
+            .brand-tamil { display: none; }
+            .language-select { width: 74px; padding-inline: 5px; }
+            .section { padding: 68px 0; }
+            .hero { min-height: auto; padding: 58px 0 72px; }
+            .hero h1 { font-size: 43px; }
+            .hero h1 span { font-size: 28px; }
+            .hero-visual { min-height: 310px; }
+            .hero-photo, .hero-frame { height: 280px; }
+            .hero-card { right: 0; bottom: 20px; width: 155px; }
+            .impact-grid, .activities-grid, .gallery-grid, .form-grid { grid-template-columns: 1fr; }
+            .mission-image, .story-image, .story-image-wrap::after { height: 290px; }
+            .story-image { width: 100%; }
+            .showcase-image { height: 280px; }
+            .activity-card { grid-template-columns: 58px 1fr; padding: 20px; }
+            .activity-icon { width: 58px; height: 58px; }
+            .gallery-head { align-items: start; flex-direction: column; }
+            .gallery-card img, .gallery-card video { height: 210px; }
+            .contact-grid { gap: 38px; }
+            .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+            .footer-bottom { flex-direction: column; gap: 8px; }
         }
     </style>
 </head>
-<body class="antialiased selection:bg-gold/30 selection:text-maroon-dark">
-
-    <!-- ==================== NAVIGATION BAR ==================== -->
-    <header class="sticky top-0 z-40 bg-ivory/95 backdrop-blur-md border-b border-gold/30 shadow-sm">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex items-center justify-between h-20">
-                <!-- Brand -->
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-full border-2 border-gold overflow-hidden shadow-md group-hover:scale-105 transition-transform shrink-0 bg-ivory">
-                        <img src="WhatsApp Image 2026-12-26 at 1.10.42 PM.jpeg" alt="Yaminini Panpattu Maiyam logo" class="w-full h-full object-cover">
-                    </div>
-                    <div class="leading-tight">
-                        <span class="block font-serif text-base sm:text-xl font-bold text-maroon">Yaminini Panpattu Maiyam</span>
-                        <span class="block font-tamil text-[11px] sm:text-xs font-semibold text-gold">யாமினி பண்பாட்டு மையம் &bull; வார்பட்டு &bull; Est. 2015</span>
-                    </div>
-                </a>
-
-                <!-- Desktop Nav -->
-                <nav class="hidden md:flex items-center gap-7">
-                    <a href="#about" class="text-sm font-medium text-charcoal hover:text-maroon transition-colors">Our Story</a>
-                    <a href="#activities" class="text-sm font-medium text-charcoal hover:text-maroon transition-colors">What We Do</a>
-                    <a href="#updates" class="text-sm font-medium text-charcoal hover:text-maroon transition-colors">Events &amp; Impact</a>
-                    <a href="#gallery" class="text-sm font-medium text-charcoal hover:text-maroon transition-colors">Gallery</a>
-                    <a href="#contact" class="text-sm font-medium text-charcoal hover:text-maroon transition-colors">Help / Enquiry</a>
-                    <a href="#contact" class="px-5 py-2.5 rounded-full bg-maroon text-ivory text-sm font-semibold hover:bg-maroon-dark transition-all border border-gold/50 shadow-sm">
-                        Support / Donate
-                    </a>
-                </nav>
-
-                <label class="sr-only" for="language-select">Choose language</label>
-                <select id="language-select" aria-label="Choose language"
-                        class="shrink-0 rounded-lg border border-gold/50 bg-ivory px-2 py-1.5 text-xs font-semibold text-maroon focus:outline-none focus:ring-2 focus:ring-maroon/30">
+<body>
+    <header class="site-header">
+        <div class="container nav-wrap">
+            <a class="brand" href="#" aria-label="Yaminini Panpattu Maiyam">
+                <img class="brand-logo" src="WhatsApp Image 2026-12-26 at 1.10.42 PM.jpeg" alt="Yaminini Panpattu Maiyam logo">
+                <div>
+                    <span class="brand-name">Yaminini Panpattu Maiyam</span>
+                    <span class="brand-tamil">யாமினி பண்பாட்டு மையம் • வார்பட்டு</span>
+                </div>
+            </a>
+            <nav class="nav" id="main-nav" aria-label="Main navigation">
+                <a href="#about" data-en="Our Story" data-ta="எங்கள் வரலாறு">Our Story</a>
+                <a href="#activities" data-en="What We Do" data-ta="எங்கள் பணிகள்">What We Do</a>
+                <a href="#projects" data-en="Events & Impact" data-ta="நிகழ்வுகள் & பணி">Events &amp; Impact</a>
+                <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
+                <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+            </nav>
+            <div class="nav-actions">
+                <label for="language-select" hidden>Choose language</label>
+                <select class="language-select" id="language-select" aria-label="Choose language">
                     <option value="en">English</option>
                     <option value="ta">தமிழ்</option>
                 </select>
-
-                <!-- Mobile Menu Button -->
-                <button id="mobile-menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-xl text-maroon hover:bg-maroon/10 transition-colors">
-                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
-                    </svg>
-                </button>
+                <a class="btn header-donate" href="#contact">
+                    <span data-en="Donate Now" data-ta="நன்கொடை">Donate Now</span>
+                    <span class="btn-arrow">↗</span>
+                </a>
+                <button class="menu-button" id="menu-button" aria-label="Open menu" aria-expanded="false">☰</button>
             </div>
-        </div>
-
-        <!-- Mobile Dropdown -->
-        <div id="mobile-menu" class="hidden md:hidden bg-ivory border-t border-gold/25 px-4 pt-3 pb-5 space-y-2 shadow-lg">
-            <a href="#about" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-maroon/5 hover:text-maroon">Our Story</a>
-            <a href="#activities" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-maroon/5 hover:text-maroon">What We Do</a>
-            <a href="#updates" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-maroon/5 hover:text-maroon">Events &amp; Impact</a>
-            <a href="#gallery" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-maroon/5 hover:text-maroon">Gallery</a>
-            <a href="#contact" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-charcoal hover:bg-maroon/5 hover:text-maroon">Help / Enquiry</a>
-            <a href="#contact" class="block mt-2 text-center px-5 py-3 rounded-full bg-maroon text-ivory text-sm font-semibold hover:bg-maroon-dark">Support / Donate</a>
         </div>
     </header>
 
-    <!-- ==================== 1. HERO SECTION ==================== -->
-    <section class="relative hero-bg text-ivory overflow-hidden py-20 sm:py-28 lg:py-32">
-        <!-- Decorative SVG Accents -->
-        <svg class="absolute left-3 bottom-0 w-40 h-64 text-gold/15 pointer-events-none hidden sm:block" viewBox="0 0 120 260" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M55 260 C55 200, 62 120, 60 20" />
-            <line x1="50" y1="210" x2="64" y2="210" />
-            <line x1="51" y1="165" x2="65" y2="165" />
-            <line x1="53" y1="120" x2="67" y2="120" />
-            <path d="M60 45 C30 20, 10 35, 0 55" />
-            <path d="M60 35 C90 10, 110 25, 120 45" />
-        </svg>
-        <div class="absolute -right-24 -top-24 w-96 h-96 rounded-full border-2 border-gold/15 pointer-events-none"></div>
-        <div class="absolute -right-12 -top-12 w-72 h-72 rounded-full border border-gold/10 pointer-events-none"></div>
-
-        <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 text-center">
-            <!-- Logo -->
-            <div class="mx-auto mb-7 w-36 h-36 sm:w-44 sm:h-44 rounded-full bg-white p-2 shadow-2xl ring-4 ring-gold/50">
-                <img src="WhatsApp Image 2026-12-26 at 1.10.42 PM.jpeg"
-                     alt="Yaminini Panpattu Maiyam logo"
-                     class="w-full h-full rounded-full object-cover">
-            </div>
-
-            <!-- Badge -->
-            <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-gold/20 border border-gold/45 text-gold-light text-xs sm:text-sm font-semibold tracking-wide mb-6">
-                <span>Founded in 2015</span>
-                <span>&bull;</span>
-                <span>Varpattu, Ponnamaravathi, Tamil Nadu</span>
-            </div>
-
-            <!-- Bilingual Title -->
-            <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-ivory leading-tight mb-3">
-                Yaminini Panpattu Maiyam
-            </h1>
-            <p class="font-tamil text-2xl sm:text-3xl font-bold text-gold-light mb-8">
-                யாமினி பண்பாட்டு மையம்
-            </p>
-
-            <!-- Thirukkural Quote -->
-            <div class="inline-block max-w-2xl mx-auto bg-maroon-dark/75 border border-gold/40 rounded-2xl px-6 py-4 mb-7 shadow-lg">
-                <p class="font-tamil text-lg sm:text-xl font-bold text-gold-soft tracking-wide">
-                    “பிறப்பொக்கும் எல்லா உயிர்க்கும்”
-                </p>
-                <p class="text-xs sm:text-sm text-ivory/80 mt-1 italic">
-                    All human beings are born equal &mdash; Thirukkural (972)
-                </p>
-            </div>
-
-            <p class="max-w-2xl mx-auto text-sm sm:text-base text-ivory/85 leading-relaxed mb-10">
-                Empowering village youth, motivating students to excel in education, celebrating Tamil culture together, and honoring dedicated community achievers in Varpattu since 2015.
-            </p>
-
-            <!-- CTA Buttons -->
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-                <a href="#activities" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-gold text-maroon-dark font-bold text-sm sm:text-base hover:bg-gold-light transition-all shadow-lg">
-                    Explore Our Work
-                </a>
-                <a href="#contact" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-transparent text-ivory font-semibold text-sm sm:text-base border-2 border-ivory/75 hover:bg-ivory/10 hover:border-gold-light transition-all">
-                    Help / Enquiry
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 2. IMPACT STATS BAR ==================== -->
-    <section class="relative z-20 -mt-8 sm:-mt-10 max-w-5xl mx-auto px-4 sm:px-6">
-        <div class="bg-ivory rounded-3xl border-2 border-gold/40 shadow-xl p-6 sm:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
-            <div class="space-y-1">
-                <p class="font-serif text-3xl sm:text-4xl font-bold text-maroon">2015</p>
-                <p class="text-xs sm:text-sm font-bold text-charcoal">Founded</p>
-                <p class="font-tamil text-[11px] text-gold font-semibold">நிறுவப்பட்டது: 2015</p>
-            </div>
-            <div class="space-y-1">
-                <p class="font-serif text-2xl sm:text-3xl font-bold text-maroon">Education</p>
-                <p class="text-xs sm:text-sm font-bold text-charcoal">Student Encouragement</p>
-                <p class="text-[11px] text-charcoal/70">10th &amp; +2 awards</p>
-            </div>
-            <div class="space-y-1">
-                <p class="font-serif text-2xl sm:text-3xl font-bold text-maroon">Culture</p>
-                <p class="text-xs sm:text-sm font-bold text-charcoal">Festivals &amp; Community</p>
-                <p class="text-[11px] text-charcoal/70">Pongal, Diwali &amp; more</p>
-            </div>
-            <div class="space-y-1">
-                <p class="font-serif text-2xl sm:text-3xl font-bold text-maroon">Recognition</p>
-                <p class="text-xs sm:text-sm font-bold text-charcoal">Local Achievers</p>
-                <p class="text-[11px] text-charcoal/70">Community contributions</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 3. ABOUT US & MILESTONE TIMELINE ==================== -->
-    <section id="about" class="py-20 sm:py-24 bg-kolam">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="max-w-3xl mx-auto text-center mb-14">
-                <p class="font-tamil text-gold text-sm font-bold mb-1">எங்கள் வரலாறு &bull; நிறுவப்பட்டது 2015</p>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mb-4">Our Story &amp; Journey (2015 &ndash; 2026)</h2>
-                <div class="kolam-divider mb-5">
-                    <span class="w-2.5 h-2.5 rotate-45 bg-gold inline-block"></span>
-                </div>
-                <p class="text-charcoal/85 text-base leading-relaxed">
-                    Established in <strong>2015</strong> in <strong>Varpattu, Ponnamaravathi</strong> (Pudukkottai District), <strong>Yaminini Panpattu Maiyam</strong> is a grassroots cultural and social trust built by passionate youth and elders. Our mission is simple yet deeply meaningful: encourage every child in our village to study well, unite all families through shared festivals, remember great social reformers, and celebrate the real-life heroes serving our community.
-                </p>
-            </div>
-
-            <!-- Milestone Timeline -->
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <div class="bg-ivory p-6 rounded-2xl border border-gold/35 shadow-sm hover:shadow-md transition-all">
-                    <span class="inline-block px-3 py-1 rounded-full bg-maroon text-gold-light text-xs font-bold mb-3">2015</span>
-                    <h3 class="font-serif text-lg font-bold text-maroon mb-2">Trust Founded</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">
-                        Yaminini Panpattu Maiyam was founded in Varpattu to promote unity, education, and Tamil cultural heritage across all generations.
-                    </p>
-                </div>
-
-                <div class="bg-ivory p-6 rounded-2xl border border-gold/35 shadow-sm hover:shadow-md transition-all">
-                    <span class="inline-block px-3 py-1 rounded-full bg-gold text-maroon-dark text-xs font-bold mb-3">2016 &ndash; 2019</span>
-                    <h3 class="font-serif text-lg font-bold text-maroon mb-2">Festivals &amp; Leaders</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">
-                        Started annual Samathuva Pongal, Diwali, Children's Day, and birth anniversary programs honoring Dr. B.R. Ambedkar and Perunthalaivar Kamarajar.
-                    </p>
-                </div>
-
-                <div class="bg-ivory p-6 rounded-2xl border border-gold/35 shadow-sm hover:shadow-md transition-all">
-                    <span class="inline-block px-3 py-1 rounded-full bg-leaf text-ivory text-xs font-bold mb-3">2020 &ndash; 2023</span>
-                    <h3 class="font-serif text-lg font-bold text-maroon mb-2">Student &amp; Achiever Awards</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">
-                        Expanded stage felicitations for 10th (SSLC) and +2 (HSC) top scorers and launched annual honors for local doctors, police officers, and social activists.
-                    </p>
-                </div>
-
-                <div class="bg-ivory p-6 rounded-2xl border border-gold/35 shadow-sm hover:shadow-md transition-all">
-                    <span class="inline-block px-3 py-1 rounded-full bg-maroon-dark text-gold-soft text-xs font-bold mb-3">2024 &ndash; 2026</span>
-                    <h3 class="font-serif text-lg font-bold text-maroon mb-2">Decade of Impact</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">
-                        Celebrating over 10+ years of community service in Varpattu with vibrant gatherings, youth leadership, and continuous encouragement for local children.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 4. WHAT WE DO (CORE ACTIVITIES) ==================== -->
-    <section id="activities" class="py-20 sm:py-24 bg-ivory-dark/70 border-y border-gold/25">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-14">
-                <p class="font-tamil text-gold text-sm font-bold mb-1">நாங்கள் செய்வது என்ன</p>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mb-4">What We Do</h2>
-                <div class="kolam-divider mb-4">
-                    <span class="w-2.5 h-2.5 rotate-45 bg-gold inline-block"></span>
-                </div>
-                <p class="text-charcoal/80 text-base">
-                    Four pillars of grassroots action driven by our trust members and youth volunteers in Varpattu.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
-                <!-- Card 1: Student Motivation -->
-                <div class="bg-ivory rounded-3xl p-7 border border-gold/30 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6">
-                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-maroon to-maroon-dark text-gold-light flex items-center justify-center shrink-0 shadow-md">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"></path>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-maroon/10 text-maroon text-[11px] font-bold uppercase tracking-wider mb-2">Education</span>
-                        <h3 class="font-serif text-xl font-bold text-maroon mb-2">Student Motivation &amp; Academic Encouragement</h3>
-                        <p class="text-sm text-charcoal/80 leading-relaxed">
-                            Motivating local children in Varpattu to focus on their studies, hosting special encouragement functions, and presenting awards and prizes to top-scoring <strong>10th (SSLC)</strong> and <strong>+2 (HSC)</strong> students.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Card 2: Festival Celebrations -->
-                <div class="bg-ivory rounded-3xl p-7 border border-gold/30 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6">
-                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold to-maroon-light text-ivory flex items-center justify-center shrink-0 shadow-md">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M7 9h10l1.5 6.5A5.5 5.5 0 0113 21h-2a5.5 5.5 0 01-5.5-5.5L7 9z"></path>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 9c0-2 1.5-3.5 3.5-3.5s3.5 1.5 3.5 3.5"></path>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/25 text-maroon text-[11px] font-bold uppercase tracking-wider mb-2">Culture &amp; Joy</span>
-                        <h3 class="font-serif text-xl font-bold text-maroon mb-2">Festival &amp; Special Occasion Celebrations</h3>
-                        <p class="text-sm text-charcoal/80 leading-relaxed">
-                            Organizing inclusive village celebrations including <strong>Samathuva Pongal</strong>, <strong>Diwali</strong>, and <strong>Children's Day</strong>—complete with traditional games, cultural events, and prizes for children and elders.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Card 3: Honoring Great Leaders -->
-                <div class="bg-ivory rounded-3xl p-7 border border-gold/30 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6">
-                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-leaf to-maroon-light text-ivory flex items-center justify-center shrink-0 shadow-md">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-leaf/15 text-leaf text-[11px] font-bold uppercase tracking-wider mb-2">Social Justice</span>
-                        <h3 class="font-serif text-xl font-bold text-maroon mb-2">Honoring Great Leaders</h3>
-                        <p class="text-sm text-charcoal/80 leading-relaxed">
-                            Celebrating the birth anniversaries of <strong>Dr. B.R. Ambedkar</strong> and <strong>Perunthalaivar Kamarajar</strong> with inspiring stage programs, speeches, and youth awards that pass forward their ideals of equality and education.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- Card 4: Annual Local Achievers Award -->
-                <div class="bg-ivory rounded-3xl p-7 border border-gold/30 shadow-sm hover:shadow-lg transition-all flex flex-col sm:flex-row gap-6">
-                    <div class="w-16 h-16 rounded-2xl bg-gradient-to-br from-gold-light to-maroon text-ivory flex items-center justify-center shrink-0 shadow-md">
-                        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                            <circle cx="12" cy="8" r="5"></circle>
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M8.5 12.5L7 21l5-3 5 3-1.5-8.5"></path>
-                        </svg>
-                    </div>
-                    <div>
-                        <span class="inline-block px-2.5 py-0.5 rounded-full bg-gold/25 text-maroon text-[11px] font-bold uppercase tracking-wider mb-2">Recognition</span>
-                        <h3 class="font-serif text-xl font-bold text-maroon mb-2">Annual Local Achievers Award</h3>
-                        <p class="text-sm text-charcoal/80 leading-relaxed">
-                            Once a year, we invite and honor exemplary local achievers—<strong>doctors, police officers, social activists, and community leaders</strong>—recognizing their dedicated service with commemorative shields and trophies.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 5. EVENTS, IMPACT & TRUST UPDATES ==================== -->
-    <section id="updates" class="py-20 sm:py-24 bg-ivory-dark/70 border-y border-gold/25">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-2xl mx-auto mb-12">
-                <p class="font-tamil text-gold text-sm font-bold mb-1">நிகழ்வுகள் &amp; சமூகப் பணி</p>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mb-4">Events, Impact &amp; Trust Updates</h2>
-                <p class="text-charcoal/80 text-base">We’ll share confirmed information here as it becomes available.</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                <article class="bg-ivory p-6 sm:p-8 rounded-3xl border border-gold/35 shadow-sm">
-                    <h3 class="font-serif text-xl font-bold text-maroon mb-3">Upcoming Events</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed mb-5">No upcoming event dates are published yet. Confirmed dates, venues, and participation details will be posted here.</p>
-                    <a href="#contact" class="inline-flex px-5 py-2.5 rounded-full bg-maroon text-ivory text-sm font-semibold hover:bg-maroon-dark transition-colors">Ask about events</a>
-                </article>
-
-                <article class="bg-ivory p-6 sm:p-8 rounded-3xl border border-gold/35 shadow-sm">
-                    <h3 class="font-serif text-xl font-bold text-maroon mb-3">Our Impact</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">Verified totals for students supported, awards presented, and events held are not available yet. We’ll publish figures with their reporting period after records are confirmed.</p>
-                </article>
-
-                <article class="bg-ivory p-6 sm:p-8 rounded-3xl border border-gold/35 shadow-sm">
-                    <h3 class="font-serif text-xl font-bold text-maroon mb-3">Transparency &amp; Trust Details</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed mb-4">Registration details and public financial or activity reports will be added here when confirmed and ready to share.</p>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">For donation enquiries, call the official support number below to confirm the current process. This website does not collect payments.</p>
-                </article>
-
-                <article class="bg-ivory p-6 sm:p-8 rounded-3xl border border-gold/35 shadow-sm">
-                    <h3 class="font-serif text-xl font-bold text-maroon mb-3">தமிழ் தகவல்கள் / Tamil Information</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">Choose தமிழ் from the language menu to read this page in Tamil.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 6. GALLERY SECTION ==================== -->
-    <section id="gallery" class="py-20 sm:py-24 bg-ivory">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
                 <div>
-                    <p class="font-tamil text-gold text-sm font-bold mb-1">புகைப்படத் தொகுப்பு</p>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon">Community Moments &amp; Gallery</h2>
-                </div>
-                <!-- Filter Buttons -->
-                <div class="flex flex-wrap gap-2" id="gallery-filters">
-                    <button data-filter="All" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon text-ivory transition-colors">All</button>
-                    <button data-filter="Pongal & Festivals" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Pongal &amp; Festivals</button>
-                    <button data-filter="Ambedkar Jayanthi" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Ambedkar Jayanthi</button>
-                    <button data-filter="Student Awards" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Student Awards</button>
-                    <button data-filter="Award Function" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Award Function</button>
-                    <button data-filter="Independence Day" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Independence Day</button>
-                    <button data-filter="Drama" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Drama</button>
-                    <button data-filter="Videos" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Videos</button>
-                </div>
-            </div>
-            <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-                <!-- Populated by JS -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ==================== 7. CONTACT, FOUNDERS & SUPPORT ==================== -->
-    <section id="contact" class="py-20 sm:py-24 bg-kolam border-t border-gold/25">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
-                <!-- Left Column: Location & Contact Cards -->
-                <div class="lg:col-span-5 space-y-6">
-                    <div>
-                        <p class="font-tamil text-gold text-sm font-bold mb-1">தொடர்பு &amp; நன்கொடைகள்</p>
-                        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-maroon mb-3">Support, Donate &amp; Connect</h2>
-                        <p class="text-sm sm:text-base text-charcoal/80 leading-relaxed">
-                            Your support helps us encourage students, host village festivals, and honor local achievers in Varpattu. Contact our youth group members for coordination and enquiries.
-                        </p>
-                    </div>
-
-                    <!-- Location Card -->
-                    <div class="bg-ivory p-5 rounded-2xl border border-gold/35 shadow-sm flex items-start gap-4">
-                        <div class="w-11 h-11 rounded-full bg-maroon text-gold-light flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                        </div>
-                        <div>
-                            <h3 class="font-bold text-maroon text-sm">Trust Location</h3>
-                            <p class="text-sm text-charcoal/80 mt-0.5">Varpattu, Ponnamaravathi,<br>Pudukkottai District, Tamil Nadu</p>
-                        </div>
-                    </div>
-
-                    <!-- Email Contact -->
-                    <a href="mailto:dcom75725@gmail.com" aria-label="Email Yaminini Panpattu Maiyam"
-                       class="bg-ivory p-5 rounded-2xl border border-gold/35 shadow-sm flex items-center gap-4 hover:shadow-md hover:border-maroon/40 transition-all">
-                        <div class="w-11 h-11 rounded-full bg-maroon text-gold-light flex items-center justify-center shrink-0">
-                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 6.75A2.25 2.25 0 015.25 4.5h13.5A2.25 2.25 0 0121 6.75v10.5a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 17.25V6.75z"></path>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.5 6l8.5 7 8.5-7"></path>
-                            </svg>
-                        </div>
-                        <div>
-                            <span class="block text-[11px] font-bold uppercase tracking-wider text-gold">Email Us</span>
-                            <span class="block font-serif text-lg sm:text-xl font-bold text-maroon mt-0.5 break-all">dcom75725@gmail.com</span>
-                        </div>
-                    </a>
-
-                    <!-- Instagram -->
-                    <a href="https://www.instagram.com/yam.ini1404/" target="_blank" rel="noopener noreferrer"
-                       class="bg-ivory p-5 rounded-2xl border-2 border-gold/50 shadow-md flex items-center gap-4 hover:shadow-lg hover:border-maroon/40 transition-all">
-                        <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 text-white flex items-center justify-center shrink-0">
-                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="1.8">
-                                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-                                <circle cx="12" cy="12" r="4"></circle>
-                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-                            </svg>
-                        </div>
-                        <div>
-                            <span class="block text-[11px] font-bold uppercase tracking-wider text-gold">Follow us on Instagram</span>
-                            <span class="block font-serif text-xl font-bold text-maroon mt-0.5">@yam.ini1404</span>
-                        </div>
-                    </a>
-
-                    <!-- Contact 1: Help / Support & Donations -->
-                    <div class="bg-ivory p-5 rounded-2xl border-2 border-gold/50 shadow-md">
-                        <div class="flex items-center justify-between gap-2 mb-2">
-                            <span class="px-2.5 py-0.5 rounded-full bg-gold/25 text-maroon text-[11px] font-bold uppercase tracking-wider">Help / Support &amp; Donations</span>
-                        </div>
-                        <a href="tel:+918056691193" class="block font-serif text-2xl font-bold text-maroon hover:text-gold transition-colors mb-3">
-                            +91 80566 91193
+                    <div class="eyebrow" data-en="Founded in 2015 • Varpattu" data-ta="2015-ல் தொடக்கம் • வார்பட்டு">Founded in 2015 • Varpattu</div>
+                    <h1>
+                        Yaminini
+                        <span data-en="Panpattu Maiyam" data-ta="பண்பாட்டு மையம்">Panpattu Maiyam</span>
+                    </h1>
+                    <p class="hero-copy" data-en="Empowering village youth, motivating students, celebrating Tamil culture, and honoring people who serve our community in Varpattu since 2015."
+                       data-ta="2015 முதல் வார்பட்டில் இளைஞர்களை மேம்படுத்தி, மாணவர்கள் கல்வியில் சிறந்து விளங்க ஊக்குவித்து, தமிழ் கலாசாரத்தை கொண்டாடி, சமூகத்திற்கு சேவை செய்யும் சாதனையாளர்களைப் பாராட்டுகிறோம்.">
+                        Empowering village youth, motivating students, celebrating Tamil culture, and honoring people who serve our community in Varpattu since 2015.
+                    </p>
+                    <div class="hero-actions">
+                        <a class="btn" href="#activities">
+                            <span data-en="Explore Our Work" data-ta="எங்கள் பணிகளைப் பாருங்கள்">Explore Our Work</span>
+                            <span class="btn-arrow">→</span>
                         </a>
-                        <div class="flex flex-wrap gap-2">
-                            <a href="tel:+918056691193" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-maroon text-ivory text-xs font-semibold hover:bg-maroon-dark transition-colors">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                                Call Now
-                            </a>
-                            <button onclick="copyNumber('+91 80566 91193', this)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-ivory-dark text-maroon border border-gold/50 text-xs font-semibold hover:bg-gold/20 transition-colors">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2" stroke-width="2"></rect><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke-width="2"></path></svg>
-                                <span>Copy Number</span>
-                            </button>
-                        </div>
-                    </div>
-
-                    <!-- Contact 2: Youth Group Coordination -->
-                    <div class="bg-ivory p-5 rounded-2xl border-2 border-gold/50 shadow-md">
-                        <div class="flex items-center justify-between gap-2 mb-2">
-                            <span class="px-2.5 py-0.5 rounded-full bg-maroon/10 text-maroon text-[11px] font-bold uppercase tracking-wider">Youth Group Members / Coordination</span>
-                        </div>
-                        <a href="tel:+919788457022" class="block font-serif text-2xl font-bold text-maroon hover:text-gold transition-colors mb-3">
-                            +91 97884 57022
+                        <a class="btn btn-coral" href="#contact">
+                            <span data-en="Help / Enquiry" data-ta="உதவி / விசாரணை">Help / Enquiry</span>
+                            <span class="btn-arrow">→</span>
                         </a>
-                        <div class="flex flex-wrap gap-2">
-                            <a href="tel:+919788457022" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-maroon text-ivory text-xs font-semibold hover:bg-maroon-dark transition-colors">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                                Call Now
-                            </a>
-                            <button onclick="copyNumber('+91 97884 57022', this)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-ivory-dark text-maroon border border-gold/50 text-xs font-semibold hover:bg-gold/20 transition-colors">
-                                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><rect x="9" y="9" width="13" height="13" rx="2" ry="2" stroke-width="2"></rect><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1" stroke-width="2"></path></svg>
-                                <span>Copy Number</span>
-                            </button>
-                        </div>
                     </div>
                 </div>
-
-                <!-- Right Column: Volunteer / Inquiry Form -->
-                <div class="lg:col-span-7">
-                    <div class="bg-ivory p-7 sm:p-10 rounded-3xl border border-gold/35 shadow-lg">
-                        <h3 class="font-serif text-2xl font-bold text-maroon mb-1">Volunteer or Send an Inquiry</h3>
-                        <p class="text-sm text-charcoal/70 mb-6">Join our initiatives in Varpattu or send a message regarding donations and events.</p>
-
-                        <form id="contact-form" action="https://formsubmit.co/dcom75725@gmail.com" method="POST" class="space-y-4" novalidate>
-                            <input type="hidden" name="_subject" value="New Yaminini Panpattu Maiyam website inquiry">
-                            <input type="hidden" name="_template" value="table">
-                            <input type="hidden" name="_captcha" value="false">
-                            <input type="text" name="_honey" tabindex="-1" autocomplete="off"
-                                   class="hidden" aria-hidden="true">
-                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                                <div>
-                                    <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Full Name *</label>
-                                    <input type="text" id="c-name" name="name" required placeholder="Your name"
-                                           class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
-                                </div>
-                                <div>
-                                    <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Phone / Email *</label>
-                                    <input type="text" id="c-contact" name="phone_or_email" required placeholder="Phone or email"
-                                           class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
-                                </div>
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Purpose</label>
-                                <select id="c-interest" name="purpose" class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon">
-                                    <option>Support / Donate for Events &amp; Prizes</option>
-                                    <option>Join as a Youth Volunteer</option>
-                                    <option>Student Award (10th / +2) Inquiry</option>
-                                    <option>Help / Enquiry</option>
-                                    <option>General Inquiry / Community Connect</option>
-                                </select>
-                            </div>
-
-                            <div>
-                                <label class="block text-xs font-bold text-charcoal/80 uppercase tracking-wider mb-1.5">Message *</label>
-                                <textarea id="c-message" name="message" rows="4" required placeholder="Write your message here..."
-                                          class="w-full px-4 py-3 rounded-xl bg-ivory-dark/60 border border-gold/35 text-sm focus:outline-none focus:ring-2 focus:ring-maroon/30 focus:border-maroon resize-none"></textarea>
-                            </div>
-
-                            <div id="contact-feedback" class="hidden rounded-xl p-3.5 text-sm font-medium"></div>
-
-                            <button type="submit" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-maroon text-ivory font-bold text-sm hover:bg-maroon-dark transition-all shadow-md">
-                                Submit Message
-                            </button>
-                            <p class="text-xs text-charcoal/65 leading-relaxed" id="contact-privacy">
-                                This form is processed by FormSubmit and sends your message to the trust’s contact email. Your details are used to respond to your enquiry; please do not include banking, payment, or government ID information.
-                            </p>
-                        </form>
+                <div class="hero-visual">
+                    <div class="hero-frame"></div>
+                    <img class="hero-photo" src="pongal2.jpg.jpg" alt="Community gathering in Varpattu">
+                    <div class="hero-card">
+                        <strong>2015</strong>
+                        <span data-en="Serving the Varpattu community" data-ta="வார்பட்டு சமூகத்திற்கு சேவை">Serving the Varpattu community</span>
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- ==================== 8. FOOTER ==================== -->
-    <footer class="bg-maroon-dark text-ivory/85 pt-14 pb-8 border-t-4 border-gold">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-10 border-b border-ivory/15">
+        <section class="section mission" id="about">
+            <div class="container mission-grid">
                 <div>
-                    <h3 class="font-serif text-2xl font-bold text-ivory">Yaminini Panpattu Maiyam</h3>
-                    <p class="font-tamil text-sm text-gold-light mt-1">யாமினி பண்பாட்டு மையம் &bull; வார்பட்டு, பொன்னமராவதி, புதுக்கோட்டை மாவட்டம்</p>
-                    <p class="text-xs text-ivory/70 mt-1">Founded in 2015 (நிறுவப்பட்டது: 2015)</p>
+                    <div class="eyebrow" data-en="Our Mission" data-ta="எங்கள் நோக்கம்">Our Mission</div>
+                    <h2 class="section-title" data-en="A small step can change many lives" data-ta="ஒரு சிறிய முயற்சி பல வாழ்க்கைகளை மாற்றலாம்">A small step can change many lives</h2>
+                    <p class="section-copy" data-en="Yaminini Panpattu Maiyam is a grassroots cultural and social trust built by passionate youth and elders. We encourage every child to study well, unite families through shared festivals, remember social reformers, and celebrate the real-life heroes who serve our community."
+                       data-ta="இளைஞர்களும் பெரியோர்களும் இணைந்து உருவாக்கிய ஊர்மட்ட பண்பாட்டு மற்றும் சமூக அறக்கட்டளை இது. ஒவ்வொரு குழந்தையும் கல்வியில் முன்னேற ஊக்குவிக்கிறோம்; திருவிழாக்கள் மூலம் குடும்பங்களை ஒன்றிணைக்கிறோம்; சமூக சீர்திருத்தவாதிகளை நினைவுகூருகிறோம்; சமூகத்திற்கு சேவை செய்யும் சாதனையாளர்களைப் பாராட்டுகிறோம்.">
+                        Yaminini Panpattu Maiyam is a grassroots cultural and social trust built by passionate youth and elders. We encourage every child to study well, unite families through shared festivals, remember social reformers, and celebrate the real-life heroes who serve our community.
+                    </p>
+                    <a class="btn" href="#contact"><span data-en="Support Us" data-ta="எம்மை ஆதரியுங்கள்">Support Us</span><span class="btn-arrow">→</span></a>
                 </div>
-                <div class="flex flex-wrap gap-6 text-sm">
-                    <a href="#about" class="hover:text-gold-light transition-colors">Our Story</a>
-                    <a href="#activities" class="hover:text-gold-light transition-colors">What We Do</a>
-                    <a href="#updates" class="hover:text-gold-light transition-colors">Events &amp; Impact</a>
-                    <a href="#gallery" class="hover:text-gold-light transition-colors">Gallery</a>
-                    <a href="#contact" class="hover:text-gold-light transition-colors">Help / Enquiry</a>
-                    <a href="https://www.instagram.com/yam.ini1404/" target="_blank" rel="noopener noreferrer" class="hover:text-gold-light transition-colors">Instagram</a>
+                <img class="mission-image" src="pongal.jpg.jpg" alt="Yaminini Panpattu Maiyam community event">
+            </div>
+        </section>
+
+        <section class="section impact" id="projects">
+            <div class="container">
+                <div class="eyebrow" data-en="Community Impact" data-ta="சமூகப் பங்கு">Community Impact</div>
+                <h2 class="section-title" data-en="Serving people, culture and education" data-ta="மக்கள், கலாசாரம் மற்றும் கல்விக்கு சேவை">Serving people, culture and education</h2>
+                <div class="impact-grid">
+                    <article class="impact-card">
+                        <div class="impact-icon">🎓</div>
+                        <h3 data-en="Student Encouragement" data-ta="மாணவர் ஊக்கம்">Student Encouragement</h3>
+                        <p data-en="Awards and motivation for 10th and +2 students." data-ta="10ஆம் வகுப்பு மற்றும் +2 மாணவர்களுக்கு விருதுகளும் ஊக்கமும்.">Awards and motivation for 10th and +2 students.</p>
+                    </article>
+                    <article class="impact-card">
+                        <div class="impact-icon">🎉</div>
+                        <h3 data-en="Village Celebrations" data-ta="கிராம விழாக்கள்">Village Celebrations</h3>
+                        <p data-en="Pongal, Diwali, Children's Day and inclusive village events." data-ta="பொங்கல், தீபாவளி, குழந்தைகள் தினம் மற்றும் அனைவருக்கான கிராம நிகழ்வுகள்.">Pongal, Diwali, Children's Day and inclusive village events.</p>
+                    </article>
+                    <article class="impact-card">
+                        <div class="impact-icon">🏅</div>
+                        <h3 data-en="Achiever Awards" data-ta="சாதனையாளர் விருதுகள்">Achiever Awards</h3>
+                        <p data-en="Honoring doctors, police officers and community leaders." data-ta="மருத்துவர்கள், காவல்துறையினர் மற்றும் சமூகத் தலைவர்களைப் பாராட்டுதல்.">Honoring doctors, police officers and community leaders.</p>
+                    </article>
+                    <article class="impact-card">
+                        <div class="impact-icon">🤝</div>
+                        <h3 data-en="Community Service" data-ta="சமூக சேவை">Community Service</h3>
+                        <p data-en="Youth leadership and support for local social causes." data-ta="இளைஞர் தலைமைத்துவம் மற்றும் உள்ளூர் சமூகப் பணிகளுக்கு ஆதரவு.">Youth leadership and support for local social causes.</p>
+                    </article>
                 </div>
             </div>
-            <div class="pt-7 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-ivory/65">
-                <p>&copy; 2026 Yaminini Panpattu Maiyam, Varpattu. All rights reserved.</p>
-                <p class="font-tamil text-gold-soft font-semibold">“பிறப்பொக்கும் எல்லா உயிர்க்கும்”</p>
+        </section>
+
+        <section class="section showcase">
+            <div class="container showcase-grid">
+                <img class="showcase-image" src="gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM.jpeg" alt="Independence Day celebration">
+                <div>
+                    <div class="eyebrow" data-en="Cultural Program" data-ta="பண்பாட்டு நிகழ்ச்சி">Cultural Program</div>
+                    <h2 data-en="Celebrating our culture and community" data-ta="எங்கள் கலாசாரமும் சமூகமும்">Celebrating our culture and community</h2>
+                    <p data-en="Annual celebrations bring families, children and elders together through Pongal, drama, national days, social reformer birthdays and local award functions."
+                       data-ta="பொங்கல், நாடகம், தேசிய விழா நாட்கள், சமூக சீர்திருத்தவாதிகள் பிறந்தநாள்கள் மற்றும் உள்ளூர் விருது விழா மூலம் ஆண்டுதோறும் குடும்பங்கள், குழந்தைகள் மற்றும் பெரியோர்களை ஒன்றிணைக்கிறோம்.">
+                        Annual celebrations bring families, children and elders together through Pongal, drama, national days, social reformer birthdays and local award functions.
+                    </p>
+                    <a class="btn btn-coral" href="#gallery"><span data-en="View Gallery" data-ta="புகைப்படங்களைப் பாருங்கள்">View Gallery</span><span class="btn-arrow">→</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="activities">
+            <div class="container">
+                <div class="eyebrow" data-en="What We Do" data-ta="நாங்கள் செய்வது">What We Do</div>
+                <h2 class="section-title" data-en="Four pillars of grassroots action" data-ta="நான்கு முக்கிய சமூகப் பணிகள்">Four pillars of grassroots action</h2>
+                <div class="activities-grid">
+                    <article class="activity-card">
+                        <div class="activity-icon">🎓</div>
+                        <div><h3 data-en="Student Motivation" data-ta="மாணவர் ஊக்கம்">Student Motivation</h3><p data-en="Encouraging children to focus on studies and recognizing 10th and +2 toppers." data-ta="கல்வியில் கவனம் செலுத்த குழந்தைகளை ஊக்குவித்து 10ஆம் மற்றும் +2 தேர்வுத் தேறியவர்களைப் பாராட்டுதல்.">Encouraging children to focus on studies and recognizing 10th and +2 toppers.</p></div>
+                    </article>
+                    <article class="activity-card">
+                        <div class="activity-icon">🪔</div>
+                        <div><h3 data-en="Festival Celebrations" data-ta="திருவிழா கொண்டாட்டங்கள்">Festival Celebrations</h3><p data-en="Inclusive Pongal, Diwali and Children's Day programs with games and prizes." data-ta="விளையாட்டுகள், பரிசுகள் கொண்ட பொங்கல், தீபாவளி மற்றும் குழந்தைகள் தின நிகழ்ச்சிகள்.">Inclusive Pongal, Diwali and Children's Day programs with games and prizes.</p></div>
+                    </article>
+                    <article class="activity-card">
+                        <div class="activity-icon">📚</div>
+                        <div><h3 data-en="Honoring Leaders" data-ta="தலைவர்களைப் பாராட்டுதல்">Honoring Leaders</h3><p data-en="Programs remembering Dr. B.R. Ambedkar and Perunthalaivar Kamarajar." data-ta="டாக்டர் பி.ஆர். அம்பேத்கர் மற்றும் பெருந்தலைவர் காமராஜரை நினைவுகூரும் நிகழ்ச்சிகள்.">Programs remembering Dr. B.R. Ambedkar and Perunthalaivar Kamarajar.</p></div>
+                    </article>
+                    <article class="activity-card">
+                        <div class="activity-icon">🏆</div>
+                        <div><h3 data-en="Local Achievers Award" data-ta="உள்ளூர் சாதனையாளர் விருது">Local Achievers Award</h3><p data-en="Annual recognition for doctors, police officers, activists and community leaders." data-ta="மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்கள் மற்றும் தலைவர்களுக்கான ஆண்டு விருது.">Annual recognition for doctors, police officers, activists and community leaders.</p></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section gallery" id="gallery">
+            <div class="container">
+                <div class="gallery-head">
+                    <div>
+                        <div class="eyebrow" data-en="Gallery" data-ta="புகைப்படத் தொகுப்பு">Gallery</div>
+                        <h2 class="section-title" data-en="Moments from our community" data-ta="எங்கள் சமூக நிகழ்வுகள்">Moments from our community</h2>
+                    </div>
+                </div>
+                <div class="filter-row" id="gallery-filters">
+                    <button class="filter-button active" data-filter="All" data-en="All" data-ta="அனைத்தும்">All</button>
+                    <button class="filter-button" data-filter="Pongal & Festivals" data-en="Pongal & Festivals" data-ta="பொங்கல் & விழாக்கள்">Pongal &amp; Festivals</button>
+                    <button class="filter-button" data-filter="Ambedkar Jayanthi" data-en="Ambedkar Jayanthi" data-ta="அம்பேத்கர் ஜெயந்தி">Ambedkar Jayanthi</button>
+                    <button class="filter-button" data-filter="Student Awards" data-en="Student Awards" data-ta="மாணவர் விருதுகள்">Student Awards</button>
+                    <button class="filter-button" data-filter="Award Function" data-en="Award Function" data-ta="விருது விழா">Award Function</button>
+                    <button class="filter-button" data-filter="Independence Day" data-en="Independence Day" data-ta="சுதந்திர தினம்">Independence Day</button>
+                    <button class="filter-button" data-filter="Drama" data-en="Drama" data-ta="நாடகம்">Drama</button>
+                </div>
+                <div class="gallery-grid" id="gallery-grid"></div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <div class="eyebrow" data-en="Get in Touch" data-ta="தொடர்பு கொள்ளுங்கள்">Get in Touch</div>
+                    <h2 class="section-title" data-en="Support, donate and connect" data-ta="ஆதரவு, நன்கொடை மற்றும் தொடர்பு">Support, donate and connect</h2>
+                    <p class="section-copy" data-en="Contact our youth group for coordination, donations, student awards and community events." data-ta="ஒருங்கிணைப்பு, நன்கொடைகள், மாணவர் விருதுகள் மற்றும் சமூக நிகழ்வுகளுக்கு இளைஞர் குழுவைத் தொடர்புகொள்ளுங்கள்.">Contact our youth group for coordination, donations, student awards and community events.</p>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">☎</div>
+                        <div><strong data-en="Help / Donations" data-ta="உதவி / நன்கொடை">Help / Donations</strong><span>+91 80566 91193</span></div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">☎</div>
+                        <div><strong data-en="Youth Group Coordination" data-ta="இளைஞர் குழு ஒருங்கிணைப்பு">Youth Group Coordination</strong><span>+91 97884 57022</span></div>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-card-icon">✉</div>
+                        <div><strong data-en="Email" data-ta="மின்னஞ்சல்">Email</strong><span>dcom75725@gmail.com</span></div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contact-form" action="https://formsubmit.co/dcom75725@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Yaminini Panpattu Maiyam website inquiry">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label data-en="Full Name *" data-ta="முழுப் பெயர் *">Full Name *</label>
+                            <input id="c-name" name="name" type="text" required placeholder="Your name" data-placeholder-en="Your name" data-placeholder-ta="உங்கள் பெயர்">
+                        </div>
+                        <div class="field">
+                            <label data-en="Phone / Email *" data-ta="தொலைபேசி / மின்னஞ்சல் *">Phone / Email *</label>
+                            <input id="c-contact" name="phone_or_email" type="text" required placeholder="Phone or email" data-placeholder-en="Phone or email" data-placeholder-ta="தொலைபேசி அல்லது மின்னஞ்சல்">
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label data-en="Purpose" data-ta="காரணம்">Purpose</label>
+                        <select name="purpose" id="purpose-select">
+                            <option data-en="Support / Donate for Events & Prizes" data-ta="நிகழ்வுகள் & பரிசுகளுக்கு ஆதரவு">Support / Donate for Events &amp; Prizes</option>
+                            <option data-en="Join as a Youth Volunteer" data-ta="இளைஞர் தன்னார்வலராக இணையுங்கள்">Join as a Youth Volunteer</option>
+                            <option data-en="Student Award Inquiry" data-ta="மாணவர் விருது விசாரணை">Student Award Inquiry</option>
+                            <option data-en="General Community Inquiry" data-ta="பொதுவான சமூக விசாரணை">General Community Inquiry</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label data-en="Message *" data-ta="செய்தி *">Message *</label>
+                        <textarea id="c-message" name="message" required placeholder="Write your message here..." data-placeholder-en="Write your message here..." data-placeholder-ta="உங்கள் செய்தியை இங்கே எழுதுங்கள்..."></textarea>
+                    </div>
+                    <button class="btn" type="submit"><span data-en="Submit Message" data-ta="செய்தியை அனுப்புங்கள்">Submit Message</span><span class="btn-arrow">→</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Yaminini Panpattu Maiyam</h3>
+                    <p data-en="Varpattu, Ponnamaravathi, Pudukkottai District, Tamil Nadu" data-ta="வார்பட்டு, பொன்னமராவதி, புதுக்கோட்டை மாவட்டம், தமிழ்நாடு">Varpattu, Ponnamaravathi, Pudukkottai District, Tamil Nadu</p>
+                    <p data-en="Founded in 2015 • Community culture and education" data-ta="2015-ல் தொடங்கப்பட்டது • சமூக கலாசாரம் மற்றும் கல்வி">Founded in 2015 • Community culture and education</p>
+                </div>
+                <div>
+                    <h3 data-en="Quick Links" data-ta="விரைவு இணைப்புகள்">Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#about" data-en="Our Story" data-ta="எங்கள் வரலாறு">Our Story</a>
+                        <a href="#activities" data-en="What We Do" data-ta="எங்கள் பணிகள்">What We Do</a>
+                        <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
+                    </div>
+                </div>
+                <div>
+                    <h3 data-en="Connect" data-ta="தொடர்பு">Connect</h3>
+                    <div class="footer-links">
+                        <a href="tel:+918056691193">+91 80566 91193</a>
+                        <a href="mailto:dcom75725@gmail.com">dcom75725@gmail.com</a>
+                        <a href="https://www.instagram.com/yam.ini1404/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span data-en="© 2026 Yaminini Panpattu Maiyam. All rights reserved." data-ta="© 2026 யாமினி பண்பாட்டு மையம். அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.">© 2026 Yaminini Panpattu Maiyam. All rights reserved.</span>
+                <span>“பிறப்பொக்கும் எல்லா உயிர்க்கும்”</span>
             </div>
         </div>
     </footer>
 
-    <!-- Quick social and scroll actions -->
-    <a href="https://www.instagram.com/yam.ini1404/" target="_blank" rel="noopener noreferrer"
-       aria-label="Visit Yaminini Panpattu Maiyam on Instagram"
-       class="fixed z-40 right-4 bottom-20 w-12 h-12 rounded-full bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 text-white shadow-xl flex items-center justify-center border-2 border-white/80 hover:scale-105 transition-transform">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
-            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
-            <circle cx="12" cy="12" r="4"></circle>
-            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
-        </svg>
-    </a>
-    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
-            aria-label="Back to top"
-            class="fixed z-40 right-4 bottom-4 w-12 h-12 rounded-full bg-maroon text-ivory shadow-xl flex items-center justify-center border-2 border-gold/70 opacity-0 pointer-events-none transition-all">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
-            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
-        </svg>
-    </button>
+    <button class="back-top" id="back-top" aria-label="Back to top">↑</button>
 
-    <!-- ==================== LIGHTBOX MODAL ==================== -->
-    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop bg-charcoal/85" onclick="closeLightbox()">
-        <div class="bg-ivory w-full max-w-lg rounded-3xl overflow-hidden border-2 border-gold shadow-2xl" onclick="event.stopPropagation()">
-            <div id="lightbox-art" class="h-64 flex items-center justify-center"></div>
-            <div class="p-6">
-                <span id="lightbox-cat" class="inline-block px-3 py-1 rounded-full bg-gold/20 text-maroon text-xs font-bold uppercase tracking-wider mb-2"></span>
-                <h3 id="lightbox-title" class="font-serif text-2xl font-bold text-maroon mb-2"></h3>
-                <p id="lightbox-desc" class="text-sm text-charcoal/80 leading-relaxed mb-5"></p>
-                <button onclick="closeLightbox()" class="px-6 py-2.5 rounded-full bg-maroon text-ivory text-xs font-bold hover:bg-maroon-dark transition-colors">
-                    Close Preview
-                </button>
-            </div>
-        </div>
-    </div>
-
-    <!-- ==================== JAVASCRIPT ==================== -->
     <script>
-        const tamilTranslations = {
-            "Our Story": "எங்கள் வரலாறு",
-            "What We Do": "நாங்கள் செய்வது",
-            "Events & Impact": "நிகழ்வுகள் & சமூகப் பணி",
-            "Gallery": "புகைப்படத் தொகுப்பு",
-            "Help / Enquiry": "உதவி / விசாரணை",
-            "Support / Donate": "ஆதரவு / நன்கொடை",
-            "Founded in 2015": "2015-ல் தொடங்கப்பட்டது",
-            "Varpattu, Ponnamaravathi, Tamil Nadu": "வார்பட்டு, பொன்னமராவதி, தமிழ்நாடு",
-            "All human beings are born equal — Thirukkural (972)": "பிறப்பால் எல்லா உயிர்களும் சமம் — திருக்குறள் (972)",
-            "Empowering village youth, motivating students to excel in education, celebrating Tamil culture together, and honoring dedicated community achievers in Varpattu since 2015.": "2015 முதல் வார்பட்டில் இளைஞர்களை மேம்படுத்தி, மாணவர்கள் கல்வியில் சிறந்து விளங்க ஊக்குவித்து, தமிழ் கலாசாரத்தை ஒன்றாகக் கொண்டாடி, சமூகத்திற்கு அர்ப்பணிப்புடன் சேவை செய்பவர்களைப் பாராட்டுகிறோம்.",
-            "Explore Our Work": "எங்கள் பணிகளைப் பாருங்கள்",
-            "Founded": "தொடங்கப்பட்டது",
-            "Student Encouragement": "மாணவர் ஊக்கம்",
-            "10th & +2 awards": "10ஆம் வகுப்பு மற்றும் +2 விருதுகள்",
-            "Education": "கல்வி",
-            "Festivals & Community": "திருவிழாக்கள் & சமூகம்",
-            "Pongal, Diwali & more": "பொங்கல், தீபாவளி மற்றும் பல",
-            "Culture": "கலாசாரம்",
-            "Local Achievers": "உள்ளூர் சாதனையாளர்கள்",
-            "Community contributions": "சமூகப் பங்களிப்புகள்",
-            "Recognition": "பாராட்டு",
-            "Our Story & Journey (2015 – 2026)": "எங்கள் வரலாறும் பயணமும் (2015 – 2026)",
-            "Established in 2015 in Varpattu, Ponnamaravathi (Pudukkottai District), Yaminini Panpattu Maiyam is a grassroots cultural and social trust built by passionate youth and elders. Our mission is simple yet deeply meaningful: encourage every child in our village to study well, unite all families through shared festivals, remember great social reformers, and celebrate the real-life heroes serving our community.": "புதுக்கோட்டை மாவட்டம், பொன்னமராவதி அருகிலுள்ள வார்பட்டில் 2015-ல் இளைஞர்களும் பெரியோர்களும் இணைந்து யாமினி பண்பாட்டு மையத்தைத் தொடங்கினர். எங்கள் நோக்கம்: ஒவ்வொரு குழந்தையும் நன்றாகக் கல்வி கற்க ஊக்குவித்தல், திருவிழாக்கள் மூலம் குடும்பங்களை ஒன்றிணைத்தல், சமூக சீர்திருத்தத் தலைவர்களை நினைவுகூருதல், சமூகத்திற்கு சேவை செய்பவர்களைப் பாராட்டுதல்.",
-            "Trust Founded": "அறக்கட்டளை தொடக்கம்",
-            "Yaminini Panpattu Maiyam was founded in Varpattu to promote unity, education, and Tamil cultural heritage across all generations.": "அனைத்து தலைமுறையினரிடையே ஒற்றுமை, கல்வி மற்றும் தமிழ் பண்பாட்டு மரபை வளர்க்க வார்பட்டில் யாமினி பண்பாட்டு மையம் தொடங்கப்பட்டது.",
-            "Festivals & Leaders": "திருவிழாக்களும் தலைவர்களும்",
-            "Started annual Samathuva Pongal, Diwali, Children's Day, and birth anniversary programs honoring Dr. B.R. Ambedkar and Perunthalaivar Kamarajar.": "சமத்துவப் பொங்கல், தீபாவளி, குழந்தைகள் தினம் மற்றும் டாக்டர் பி.ஆர். அம்பேத்கர், பெருந்தலைவர் காமராஜர் பிறந்தநாள் நிகழ்ச்சிகள் ஆண்டுதோறும் நடத்தப்பட்டன.",
-            "Student & Achiever Awards": "மாணவர் மற்றும் சாதனையாளர் விருதுகள்",
-            "Expanded stage felicitations for 10th (SSLC) and +2 (HSC) top scorers and launched annual honors for local doctors, police officers, and social activists.": "10ஆம் வகுப்பு (SSLC), +2 (HSC) தேர்வுகளில் சிறந்த மதிப்பெண் பெற்ற மாணவர்களுக்கு மேடையில் பாராட்டு வழங்கப்பட்டது. உள்ளூர் மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்களுக்கும் ஆண்டு தோறும் விருதுகள் வழங்கத் தொடங்கினோம்.",
-            "Decade of Impact": "சமூகப் பணியின் பத்தாண்டுகள்",
-            "Celebrating over 10+ years of community service in Varpattu with vibrant gatherings, youth leadership, and continuous encouragement for local children.": "வார்பட்டில் பத்தாண்டுகளுக்கும் மேலான சமூகப் பணியை விழாக்கள், இளைஞர் தலைமைத்துவம் மற்றும் குழந்தைகளுக்கான தொடர்ச்சியான ஊக்கத்தின் மூலம் கொண்டாடுகிறோம்.",
-            "What We Do": "எங்கள் பணிகள்",
-            "Four pillars of grassroots action driven by our trust members and youth volunteers in Varpattu.": "வார்பட்டில் எங்கள் அறக்கட்டளை உறுப்பினர்களும் இளைஞர் தன்னார்வலர்களும் மேற்கொள்ளும் நான்கு முக்கியப் பணிகள்.",
-            "Student Motivation & Academic Encouragement": "மாணவர் ஊக்கமும் கல்வி ஊக்குவிப்பும்",
-            "Motivating local children in Varpattu to focus on their studies, hosting special encouragement functions, and presenting awards and prizes to top-scoring 10th (SSLC) and +2 (HSC) students.": "வார்பட்டு குழந்தைகள் கல்வியில் கவனம் செலுத்த ஊக்குவித்து, சிறப்பு பாராட்டு நிகழ்ச்சிகள் நடத்தி, 10ஆம் வகுப்பு (SSLC), +2 (HSC) தேர்வுகளில் சிறந்த மதிப்பெண் பெற்ற மாணவர்களுக்கு விருதுகளும் பரிசுகளும் வழங்குகிறோம்.",
-            "Culture & Joy": "கலாசாரமும் மகிழ்ச்சியும்",
-            "Festival & Special Occasion Celebrations": "திருவிழா மற்றும் சிறப்பு நாள் கொண்டாட்டங்கள்",
-            "Organizing inclusive village celebrations including Samathuva Pongal, Diwali, and Children's Day—complete with traditional games, cultural events, and prizes for children and elders.": "சமத்துவப் பொங்கல், தீபாவளி, குழந்தைகள் தினம் உள்ளிட்ட அனைவரையும் உள்ளடக்கிய கிராமக் கொண்டாட்டங்களை பாரம்பரிய விளையாட்டுகள், கலை நிகழ்ச்சிகள் மற்றும் குழந்தைகள், பெரியோர்களுக்கான பரிசுகளுடன் நடத்துகிறோம்.",
-            "Social Justice": "சமூக நீதி",
-            "Honoring Great Leaders": "சிறந்த தலைவர்களுக்கு மரியாதை",
-            "Celebrating the birth anniversaries of Dr. B.R. Ambedkar and Perunthalaivar Kamarajar with inspiring stage programs, speeches, and youth awards that pass forward their ideals of equality and education.": "டாக்டர் பி.ஆர். அம்பேத்கர் மற்றும் பெருந்தலைவர் காமராஜர் பிறந்தநாள்களில் மேடை நிகழ்ச்சிகள், உரைகள், இளைஞர் விருதுகள் மூலம் சமத்துவம் மற்றும் கல்வி குறித்த அவர்களின் கொள்கைகளைப் போற்றுகிறோம்.",
-            "Annual Local Achievers Award": "ஆண்டுதோறும் உள்ளூர் சாதனையாளர் விருது",
-            "Once a year, we invite and honor exemplary local achievers—doctors, police officers, social activists, and community leaders—recognizing their dedicated service with commemorative shields and trophies.": "மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்கள், சமூகத் தலைவர்கள் உள்ளிட்ட சிறந்த உள்ளூர் சாதனையாளர்களை ஆண்டுதோறும் அழைத்து, அவர்களின் அர்ப்பணிப்பான சேவைக்காக நினைவுக் கேடயங்களும் கோப்பைகளும் வழங்கிப் பாராட்டுகிறோம்.",
-            "Events, Impact & Trust Updates": "நிகழ்வுகள், சமூகப் பணி & அறக்கட்டளை தகவல்கள்",
-            "We’ll share confirmed information here as it becomes available.": "உறுதிப்படுத்தப்பட்ட தகவல்கள் கிடைக்கும்போது இங்கே பகிரப்படும்.",
-            "Upcoming Events": "வரவிருக்கும் நிகழ்வுகள்",
-            "No upcoming event dates are published yet. Confirmed dates, venues, and participation details will be posted here.": "வரவிருக்கும் நிகழ்வுகளின் தேதிகள் இன்னும் வெளியிடப்படவில்லை. உறுதிப்படுத்தப்பட்ட தேதிகள், இடங்கள் மற்றும் பங்கேற்பு விவரங்கள் இங்கே பகிரப்படும்.",
-            "Ask about events": "நிகழ்வுகள் பற்றி கேளுங்கள்",
-            "Our Impact": "எங்கள் சமூகப் பணி",
-            "Verified totals for students supported, awards presented, and events held are not available yet. We’ll publish figures with their reporting period after records are confirmed.": "உதவிபெற்ற மாணவர்கள், வழங்கப்பட்ட விருதுகள், நடத்தப்பட்ட நிகழ்வுகள் ஆகியவற்றின் சரிபார்க்கப்பட்ட மொத்த விவரங்கள் தற்போது இல்லை. பதிவுகள் உறுதியானதும் காலப்பகுதியுடன் விவரங்கள் வெளியிடப்படும்.",
-            "Transparency & Trust Details": "வெளிப்படைத்தன்மை & அறக்கட்டளை விவரங்கள்",
-            "Registration details and public financial or activity reports will be added here when confirmed and ready to share.": "பதிவு விவரங்கள் மற்றும் பொதுமக்களுக்கான நிதி அல்லது செயல்பாட்டு அறிக்கைகள் உறுதிப்படுத்தப்பட்டு பகிரத் தயாரானதும் இங்கே சேர்க்கப்படும்.",
-            "For donation enquiries, call the official support number below to confirm the current process. This website does not collect payments.": "நன்கொடை தொடர்பான தகவல்களுக்கு, தற்போதைய நடைமுறையை உறுதிப்படுத்த கீழே உள்ள அதிகாரப்பூர்வ உதவி எண்ணை அழைக்கவும். இந்த இணையதளம் பணம் பெறுவதில்லை.",
-            "தமிழ் தகவல்கள் / Tamil Information": "தமிழ் தகவல்கள்",
-            "Choose தமிழ் from the language menu to read this page in Tamil.": "இந்தப் பக்கத்தைத் தமிழில் படிக்க மொழிப் பட்டியலில் தமிழ் என்பதைத் தேர்ந்தெடுக்கவும்.",
-            "Community Moments & Gallery": "சமூக நிகழ்வுகள் & புகைப்படத் தொகுப்பு",
-            "All": "அனைத்தும்",
-            "Pongal & Festivals": "பொங்கல் & திருவிழாக்கள்",
-            "Ambedkar Jayanthi": "அம்பேத்கர் ஜெயந்தி",
-            "Student Awards": "மாணவர் விருதுகள்",
-            "Award Function": "விருது விழா",
-            "Independence Day": "சுதந்திர தினம்",
-            "Drama": "நாடகம்",
-            "Videos": "காணொளிகள்",
-            "Support, Donate & Connect": "ஆதரவு, நன்கொடை & தொடர்பு",
-            "Your support helps us encourage students, host village festivals, and honor local achievers in Varpattu. Contact our youth group members for coordination and enquiries.": "உங்கள் ஆதரவு மாணவர்களை ஊக்குவிக்கவும், கிராமத் திருவிழாக்களை நடத்தவும், வார்பட்டு சாதனையாளர்களைப் பாராட்டவும் உதவுகிறது. ஒருங்கிணைப்பு மற்றும் விசாரணைகளுக்கு எங்கள் இளைஞர் குழுவைத் தொடர்புகொள்ளுங்கள்.",
-            "Trust Location": "அறக்கட்டளை முகவரி",
-            "Varpattu, Ponnamaravathi, Pudukkottai District, Tamil Nadu": "வார்பட்டு, பொன்னமராவதி, புதுக்கோட்டை மாவட்டம், தமிழ்நாடு",
-            "Email Us": "மின்னஞ்சல் அனுப்புங்கள்",
-            "Follow us on Instagram": "இன்ஸ்டாகிராமில் பின்தொடருங்கள்",
-            "Help / Support & Donations": "உதவி / ஆதரவு & நன்கொடைகள்",
-            "Call Now": "இப்போது அழைக்கவும்",
-            "Copy Number": "எண்ணை நகலெடுக்கவும்",
-            "Youth Group Members / Coordination": "இளைஞர் குழு / ஒருங்கிணைப்பு",
-            "Volunteer or Send an Inquiry": "தன்னார்வலராக இணையுங்கள் அல்லது விசாரிக்கவும்",
-            "Join our initiatives in Varpattu or send a message regarding donations and events.": "வார்பட்டில் எங்கள் பணிகளில் இணையுங்கள் அல்லது நன்கொடைகள், நிகழ்வுகள் குறித்து செய்தி அனுப்புங்கள்.",
-            "Full Name *": "முழுப் பெயர் *",
-            "Phone / Email *": "தொலைபேசி / மின்னஞ்சல் *",
-            "Purpose": "காரணம்",
-            "Support / Donate for Events & Prizes": "நிகழ்வுகள் மற்றும் பரிசுகளுக்கு ஆதரவு / நன்கொடை",
-            "Join as a Youth Volunteer": "இளைஞர் தன்னார்வலராக இணையுங்கள்",
-            "Student Award (10th / +2) Inquiry": "மாணவர் விருது (10ஆம் வகுப்பு / +2) விசாரணை",
-            "General Inquiry / Community Connect": "பொதுவான விசாரணை / சமூகத் தொடர்பு",
-            "Message *": "செய்தி *",
-            "Submit Message": "செய்தியை அனுப்புங்கள்",
-            "This form is processed by FormSubmit and sends your message to the trust’s contact email. Your details are used to respond to your enquiry; please do not include banking, payment, or government ID information.": "இந்தப் படிவம் FormSubmit மூலம் செயல்படுத்தப்பட்டு, உங்கள் செய்தியை அறக்கட்டளையின் மின்னஞ்சலுக்கு அனுப்புகிறது. உங்கள் விசாரணைக்கு பதிலளிக்க விவரங்கள் பயன்படுத்தப்படும். வங்கி, பணப்பரிவர்த்தனை அல்லது அரசு அடையாள அட்டை விவரங்களைச் சேர்க்க வேண்டாம்.",
-            "Yaminini Panpattu Maiyam": "யாமினி பண்பாட்டு மையம்",
-            "Founded in 2015 (நிறுவப்பட்டது: 2015)": "2015-ல் தொடங்கப்பட்டது",
-            "Instagram": "இன்ஸ்டாகிராம்",
-            "© 2026 Yaminini Panpattu Maiyam, Varpattu. All rights reserved.": "© 2026 யாமினி பண்பாட்டு மையம், வார்பட்டு. அனைத்து உரிமைகளும் பாதுகாக்கப்பட்டவை.",
-            "Toggle Menu": "பட்டியலைத் திற / மூட",
-            "Choose language": "மொழியைத் தேர்ந்தெடுக்கவும்",
-            "Yaminini Panpattu Maiyam logo": "யாமினி பண்பாட்டு மையத்தின் சின்னம்",
-            "Visit Yaminini Panpattu Maiyam on Instagram": "யாமினி பண்பாட்டு மையத்தின் இன்ஸ்டாகிராம் பக்கத்தைப் பாருங்கள்",
-            "Back to top": "மேலே செல்லுங்கள்",
-            "Close Preview": "முன்னோட்டத்தை மூடுங்கள்",
-            "Please complete all required fields marked with *.": "* குறியிட்ட அனைத்து கட்டாயப் புலங்களையும் நிரப்பவும்.",
-            "Your name": "உங்கள் பெயர்",
-            "Phone or email": "தொலைபேசி அல்லது மின்னஞ்சல்",
-            "Write your message here...": "உங்கள் செய்தியை இங்கே எழுதுங்கள்...",
-            "Community Function Video": "சமூக நிகழ்ச்சி காணொளி",
-            "A video moment from a Yaminini Panpattu Maiyam community program.": "யாமினி பண்பாட்டு மையத்தின் சமூக நிகழ்ச்சியின் காணொளி.",
-            "Cultural Program Video": "கலை நிகழ்ச்சி காணொளி",
-            "Cultural activities and performances recorded during a trust program.": "அறக்கட்டளை நிகழ்ச்சியில் பதிவு செய்யப்பட்ட கலாசாரச் செயல்பாடுகளும் கலை நிகழ்ச்சிகளும்.",
-            "Community Award Felicitation": "சமூக சாதனையாளர் பாராட்டு",
-            "Community achievers receiving honors and awards together on stage.": "சமூக சாதனையாளர்கள் மேடையில் விருதுகளையும் பாராட்டுகளையும் பெறுகின்றனர்.",
-            "Student Award Ceremony": "மாணவர் விருது விழா",
-            "Students and volunteers gathered for the award ceremony and group felicitation.": "விருது விழா மற்றும் குழுப் பாராட்டு நிகழ்ச்சிக்காக மாணவர்களும் தன்னார்வலர்களும் கூடினர்.",
-            "Prize Distribution Moment": "பரிசு வழங்கும் தருணம்",
-            "Participants receiving certificates and prizes during the community function.": "சமூக நிகழ்ச்சியில் பங்கேற்பாளர்கள் சான்றிதழ்களையும் பரிசுகளையும் பெறுகின்றனர்.",
-            "Award Group Presentation": "விருது பெற்றோர் குழுப் படம்",
-            "Award recipients standing together with organizers and community members.": "விருது பெற்றவர்கள் ஏற்பாட்டாளர்கள் மற்றும் சமூக உறுப்பினர்களுடன் நிற்கின்றனர்.",
-            "Independence Day Flag Hoisting": "சுதந்திர தினக் கொடியேற்றம்",
-            "Flag hoisting and community participation during the Independence Day celebration.": "சுதந்திர தினக் கொண்டாட்டத்தில் கொடியேற்றமும் சமூகப் பங்கேற்பும்.",
-            "Independence Day Gathering": "சுதந்திர தினக் கூட்டம்",
-            "Villagers and students gathered around the national flag with pride.": "கிராம மக்களும் மாணவர்களும் தேசியக் கொடியைச் சுற்றி பெருமையுடன் கூடினர்.",
-            "Independence Day Stage Program": "சுதந்திர தின மேடை நிகழ்ச்சி",
-            "Independence Day stage program featuring community members and young participants.": "சமூக உறுப்பினர்களும் இளைஞர்களும் பங்கேற்ற சுதந்திர தின மேடை நிகழ்ச்சி.",
-            "Drama Costume Presentation": "நாடக உடை அலங்காரம்",
-            "Young performers in traditional costumes presenting a cultural drama.": "பாரம்பரிய உடையில் இளம் கலைஞர்கள் பண்பாட்டு நாடகத்தை வழங்குகின்றனர்.",
-            "Drama Character: Warriors": "நாடகப் பாத்திரங்கள்: வீரர்கள்",
-            "Children and youth performing as traditional warrior characters.": "குழந்தைகளும் இளைஞர்களும் பாரம்பரிய வீரர் பாத்திரங்களில் நடிக்கின்றனர்.",
-            "Drama Performance": "நாடக நிகழ்ச்சி",
-            "A stage performance by the youth cultural drama team.": "இளைஞர் பண்பாட்டு நாடகக் குழுவின் மேடை நிகழ்ச்சி.",
-            "Traditional Drama Ensemble": "பாரம்பரிய நாடகக் குழு",
-            "Drama performers and traditional stage characters in costume.": "நாடகக் கலைஞர்களும் பாரம்பரிய மேடைப் பாத்திரங்களும் உடையணிந்து உள்ளனர்.",
-            "Drama Rehearsal": "நாடக ஒத்திகை",
-            "A cultural drama rehearsal with performers on the event stage.": "நிகழ்ச்சி மேடையில் கலைஞர்களுடன் பண்பாட்டு நாடக ஒத்திகை.",
-            "Ambedkar Jayanthi Speech": "அம்பேத்கர் ஜெயந்தி உரை",
-            "A youth speaker addressing the Ambedkar Jayanthi stage program.": "அம்பேத்கர் ஜெயந்தி மேடை நிகழ்ச்சியில் இளைஞர் உரையாற்றுகிறார்.",
-            "Ambedkar Jayanthi Address": "அம்பேத்கர் ஜெயந்தி நிகழ்ச்சி",
-            "Community members participating in the social justice memorial program.": "சமூக நீதி நினைவு நிகழ்ச்சியில் சமூக உறுப்பினர்கள் பங்கேற்கின்றனர்.",
-            "Ambedkar Jayanthi Children & Elders": "அம்பேத்கர் ஜெயந்தியில் குழந்தைகளும் பெரியோர்களும்",
-            "Children and elders gathering for the Ambedkar Jayanthi celebration.": "அம்பேத்கர் ஜெயந்திக் கொண்டாட்டத்திற்காக குழந்தைகளும் பெரியோர்களும் கூடுகின்றனர்.",
-            "Samathuva Pongal Cooking": "சமத்துவப் பொங்கல் சமையல்",
-            "Families and women of Varpattu cooking Pongal together in clay pots over open woodfires in unity and celebration.": "ஒற்றுமையுடனும் மகிழ்ச்சியுடனும் வார்பட்டு குடும்பங்களும் பெண்களும் விறகு அடுப்பில் மண்பானைகளில் பொங்கல் சமைக்கின்றனர்.",
-            "Village Group Celebration & Sugarcane": "கரும்புடன் கிராமக் கொண்டாட்டம்",
-            "Generations of Varpattu gathering proudly in front of the festival banner framed by tall sugarcane.": "உயரமான கரும்புகளால் அலங்கரிக்கப்பட்ட திருவிழா பதாகையின் முன் வார்பட்டு தலைமுறையினர் பெருமையுடன் கூடினர்.",
-            "Dr. B.R. Ambedkar Jayanthi Stage": "டாக்டர் பி.ஆர். அம்பேத்கர் ஜெயந்தி மேடை",
-            "Evening stage program with youth volunteers, students, and elders honoring equality and social justice.": "சமத்துவம் மற்றும் சமூக நீதியைப் போற்றும் இளைஞர் தன்னார்வலர்கள், மாணவர்கள், பெரியோர்கள் பங்கேற்ற மாலை மேடை நிகழ்ச்சி.",
-            "Stage Honors & Shields": "மேடைப் பாராட்டும் கேடயங்களும்",
-            "Presenting shields and trophies to dedicated local achievers including doctors, police officers, and social activists.": "மருத்துவர்கள், காவல்துறையினர், சமூக ஆர்வலர்கள் உள்ளிட்ட அர்ப்பணிப்பான உள்ளூர் சாதனையாளர்களுக்கு கேடயங்களும் கோப்பைகளும் வழங்கப்படுகின்றன.",
-            "Prize Distribution to Children": "குழந்தைகளுக்குப் பரிசுகள் வழங்குதல்",
-            "Encouraging children and families with thoughtful gifts, household items, and stationery during Children's Day & Pongal.": "குழந்தைகள் தினம் மற்றும் பொங்கலின்போது குழந்தைகளுக்கும் குடும்பங்களுக்கும் பரிசுகள், வீட்டுப் பொருட்கள், எழுதுபொருட்கள் வழங்கி ஊக்குவிக்கிறோம்.",
-            "10th & +2 Student Felicitation": "10ஆம் வகுப்பு மற்றும் +2 மாணவர் பாராட்டு",
-            "Honoring top-scoring SSLC (10th) and HSC (+2) students on stage to motivate academic excellence across Varpattu.": "வார்பட்டு மாணவர்கள் கல்வியில் சிறந்து விளங்க ஊக்கமளிக்க, SSLC (10ஆம் வகுப்பு), HSC (+2) தேர்வுகளில் அதிக மதிப்பெண் பெற்ற மாணவர்களை மேடையில் பாராட்டுகிறோம்.",
-            "Copied!": "நகலெடுக்கப்பட்டது!"
-        };
+        const menuButton = document.getElementById("menu-button");
+        const mainNav = document.getElementById("main-nav");
+        menuButton.addEventListener("click", () => {
+            const open = mainNav.classList.toggle("open");
+            menuButton.setAttribute("aria-expanded", open ? "true" : "false");
+            menuButton.textContent = open ? "×" : "☰";
+        });
+        mainNav.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+            mainNav.classList.remove("open");
+            menuButton.setAttribute("aria-expanded", "false");
+            menuButton.textContent = "☰";
+        }));
 
-        const languageSelect = document.getElementById('language-select');
-        let currentLanguage = 'en';
-        try {
-            currentLanguage = localStorage.getItem('ypm-language') === 'ta' ? 'ta' : 'en';
-        } catch (error) {
-            console.error('Unable to read the saved language preference.', error);
-        }
+        const galleryItems = [
+            { titleEn:"Community Function", titleTa:"சமூக நிகழ்ச்சி", category:"Award Function", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM_2.jpeg", descEn:"Community achievers receiving honors and awards together.", descTa:"சமூக சாதனையாளர்கள் விருதுகளும் பாராட்டுகளும் பெறுகிறார்கள்." },
+            { titleEn:"Student Award Ceremony", titleTa:"மாணவர் விருது விழா", category:"Award Function", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.11_PM.jpeg", descEn:"Students and volunteers gathered for an award ceremony.", descTa:"மாணவர்களும் தன்னார்வலர்களும் விருது விழாவுக்கு கூடினர்." },
+            { titleEn:"Independence Day Flag Hoisting", titleTa:"சுதந்திர தினக் கொடியேற்றம்", category:"Independence Day", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM.jpeg", descEn:"Flag hoisting and community participation.", descTa:"கொடியேற்றமும் சமூகப் பங்கேற்பும்." },
+            { titleEn:"Independence Day Gathering", titleTa:"சுதந்திர தினக் கூட்டம்", category:"Independence Day", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM_1.jpeg", descEn:"Villagers gathered around the national flag with pride.", descTa:"கிராம மக்கள் தேசியக் கொடியைச் சுற்றி பெருமையுடன் கூடினர்." },
+            { titleEn:"Traditional Drama Ensemble", titleTa:"பாரம்பரிய நாடகக் குழு", category:"Drama", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.08_PM.jpeg", descEn:"Drama performers in colorful traditional costumes.", descTa:"பாரம்பரிய உடையில் நாடகக் கலைஞர்கள்." },
+            { titleEn:"Drama Rehearsal", titleTa:"நாடக ஒத்திகை", category:"Drama", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.08_PM_1.jpeg", descEn:"A cultural drama rehearsal on the event stage.", descTa:"நிகழ்ச்சி மேடையில் பண்பாட்டு நாடக ஒத்திகை." },
+            { titleEn:"Ambedkar Jayanthi Speech", titleTa:"அம்பேத்கர் ஜெயந்தி உரை", category:"Ambedkar Jayanthi", image:"gallery/WhatsApp_Image_2026-12-26_at_3.42.09_PM.jpeg", descEn:"A youth speaker addressing the stage program.", descTa:"மேடை நிகழ்ச்சியில் இளைஞர் உரையாற்றுகிறார்." },
+            { titleEn:"Samathuva Pongal Cooking", titleTa:"சமத்துவப் பொங்கல் சமையல்", category:"Pongal & Festivals", image:"pongal1.jpg.jpg", descEn:"Families cooking Pongal together in unity.", descTa:"குடும்பங்கள் ஒற்றுமையுடன் பொங்கல் சமைக்கின்றனர்." },
+            { titleEn:"Village Group Celebration", titleTa:"கிராமக் கொண்டாட்டம்", category:"Pongal & Festivals", image:"pongal2.jpg.jpg", descEn:"Generations gathered for a village festival.", descTa:"கிராமத் திருவிழாவுக்கு அனைத்து தலைமுறையினரும் கூடினர்." },
+            { titleEn:"10th & +2 Student Felicitation", titleTa:"10ஆம் வகுப்பு & +2 மாணவர் பாராட்டு", category:"Student Awards", image:"pongal5.jpg.jpg", descEn:"Honoring academic achievers to inspire others.", descTa:"மற்றவர்களுக்கு ஊக்கம் அளிக்க கல்விச் சாதனையாளர்களைப் பாராட்டுதல்." }
+        ];
 
-        function normalizeTranslationKey(text) {
-            return text.replace(/\s+/g, ' ').trim();
+        const galleryGrid = document.getElementById("gallery-grid");
+        let currentFilter = "All";
+        let currentLanguage = localStorage.getItem("ypm-language") === "ta" ? "ta" : "en";
+
+        function renderGallery() {
+            const items = currentFilter === "All" ? galleryItems : galleryItems.filter(item => item.category === currentFilter);
+            galleryGrid.innerHTML = items.map(item => `
+                <article class="gallery-card">
+                    <img src="${item.image}" loading="lazy" alt="${currentLanguage === "ta" ? item.titleTa : item.titleEn}">
+                    <div class="gallery-card-body">
+                        <h3>${currentLanguage === "ta" ? item.titleTa : item.titleEn}</h3>
+                        <p>${currentLanguage === "ta" ? item.descTa : item.descEn}</p>
+                    </div>
+                </article>
+            `).join("");
         }
 
         function applyLanguage(language) {
             currentLanguage = language;
             document.documentElement.lang = language;
-            languageSelect.value = language;
-            document.title = language === 'ta'
-                ? 'யாமினி பண்பாட்டு மையம் — வார்பட்டு, பொன்னமராவதி'
-                : 'Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம் — Varpattu, Ponnamaravathi';
-
-            const textSelector = 'h1, h2, h3, h4, p, span, a, button, label, option';
-            const elements = [...document.querySelectorAll(textSelector)];
-
-            if (language === 'en') {
-                elements.forEach((element) => {
-                    if (element.dataset.originalMarkup) {
-                        element.innerHTML = element.dataset.originalMarkup;
-                    }
-                });
-            } else {
-                elements.forEach((element) => {
-                    const key = normalizeTranslationKey(element.textContent);
-                    const translation = tamilTranslations[key];
-                    if (!translation) return;
-
-                    const hasTranslatedChild = [...element.querySelectorAll(textSelector)]
-                        .some(child => tamilTranslations[normalizeTranslationKey(child.textContent)]);
-                    if (hasTranslatedChild) return;
-
-                    if (!element.dataset.originalMarkup) {
-                        element.dataset.originalMarkup = element.innerHTML;
-                    }
-                    if (element.querySelector('svg')) {
-                        const textNodes = [...element.childNodes].filter(node => node.nodeType === Node.TEXT_NODE);
-                        if (textNodes.length) {
-                            textNodes[0].textContent = ` ${translation}`;
-                            textNodes.slice(1).forEach(node => { node.textContent = ''; });
-                        } else {
-                            element.append(document.createTextNode(translation));
-                        }
-                    } else {
-                        element.textContent = translation;
-                    }
-                });
-            }
-
-            [
-                ['placeholder', 'originalPlaceholder'],
-                ['aria-label', 'originalAriaLabel'],
-                ['alt', 'originalAlt']
-            ].forEach(([attribute, originalKey]) => {
-                document.querySelectorAll(`[${attribute}]`).forEach((element) => {
-                    if (!element.dataset[originalKey]) {
-                        element.dataset[originalKey] = element.getAttribute(attribute);
-                    }
-                    const original = element.dataset[originalKey];
-                    element.setAttribute(attribute, language === 'ta' ? (tamilTranslations[original] || original) : original);
-                });
+            document.body.classList.toggle("ta", language === "ta");
+            document.getElementById("language-select").value = language;
+            document.querySelectorAll("[data-en][data-ta]").forEach(element => {
+                element.textContent = element.dataset[language];
             });
-
+            document.querySelectorAll("[data-placeholder-en][data-placeholder-ta]").forEach(element => {
+                element.placeholder = element.dataset["placeholder" + (language === "ta" ? "Ta" : "En")];
+            });
+            document.title = language === "ta"
+                ? "யாமினி பண்பாட்டு மையம் — வார்பட்டு"
+                : "Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம்";
+            localStorage.setItem("ypm-language", language);
             renderGallery();
-            try {
-                localStorage.setItem('ypm-language', language);
-            } catch (error) {
-                console.error('Unable to save the language preference.', error);
-            }
         }
 
-        languageSelect.addEventListener('change', () => applyLanguage(languageSelect.value));
+        document.getElementById("language-select").addEventListener("change", event => applyLanguage(event.target.value));
+        document.querySelectorAll(".filter-button").forEach(button => button.addEventListener("click", () => {
+            document.querySelectorAll(".filter-button").forEach(item => item.classList.remove("active"));
+            button.classList.add("active");
+            currentFilter = button.dataset.filter;
+            renderGallery();
+        }));
 
-        // 1. Mobile Menu Toggle
-        const mobileBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileBtn.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
-        mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mobileMenu.classList.add('hidden')));
+        const backTop = document.getElementById("back-top");
+        window.addEventListener("scroll", () => backTop.classList.toggle("visible", window.scrollY > 600), { passive:true });
+        backTop.addEventListener("click", () => window.scrollTo({ top:0, behavior:"smooth" }));
 
-        // 2. Copy to Clipboard helper (using document.execCommand for iframe compatibility)
-        window.copyNumber = function(text, btn) {
-            const textarea = document.createElement('textarea');
-            textarea.value = text;
-            textarea.style.position = 'fixed';
-            textarea.style.opacity = '0';
-            document.body.appendChild(textarea);
-            textarea.select();
-            try {
-                document.execCommand('copy');
-                const span = btn.querySelector('span');
-                const original = span.textContent;
-                span.textContent = currentLanguage === 'ta' ? tamilTranslations['Copied!'] : 'Copied!';
-                setTimeout(() => { span.textContent = original; }, 1800);
-            } catch (err) {
-                console.error('Copy failed', err);
-            }
-            document.body.removeChild(textarea);
-        };
-
-        // 3. Gallery Items & Filtering
-        const galleryItems = [
-            {
-                title: "Community Function Video",
-                category: "Videos",
-                mediaType: "video",
-                image: "gallery/videos/WhatsApp_Video_2026-12-26_at_3.42.05_PM.mp4",
-                desc: "A video moment from a Yaminini Panpattu Maiyam community program."
-            },
-            {
-                title: "Cultural Program Video",
-                category: "Videos",
-                mediaType: "video",
-                image: "gallery/videos/WhatsApp_Video_2026-12-26_at_3.42.06_PM.mp4",
-                desc: "Cultural activities and performances recorded during a trust program."
-            },
-            {
-                title: "Community Award Felicitation",
-                category: "Award Function",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM_2.jpeg",
-                desc: "Community achievers receiving honors and awards together on stage."
-            },
-            {
-                title: "Student Award Ceremony",
-                category: "Award Function",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.11_PM.jpeg",
-                desc: "Students and volunteers gathered for the award ceremony and group felicitation."
-            },
-            {
-                title: "Prize Distribution Moment",
-                category: "Award Function",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.11_PM_1.jpeg",
-                desc: "Participants receiving certificates and prizes during the community function."
-            },
-            {
-                title: "Award Group Presentation",
-                category: "Award Function",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.11_PM_2.jpeg",
-                desc: "Award recipients standing together with organizers and community members."
-            },
-            {
-                title: "Independence Day Flag Hoisting",
-                category: "Independence Day",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM.jpeg",
-                desc: "Flag hoisting and community participation during the Independence Day celebration."
-            },
-            {
-                title: "Independence Day Gathering",
-                category: "Independence Day",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.10_PM_1.jpeg",
-                desc: "Villagers and students gathered around the national flag with pride."
-            },
-            {
-                title: "Independence Day Stage Program",
-                category: "Independence Day",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.06_PM.jpeg",
-                desc: "Independence Day stage program featuring community members and young participants."
-            },
-            {
-                title: "Drama Costume Presentation",
-                category: "Drama",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.07_PM.jpeg",
-                desc: "Young performers in traditional costumes presenting a cultural drama."
-            },
-            {
-                title: "Drama Character: Warriors",
-                category: "Drama",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.07_PM_1.jpeg",
-                desc: "Children and youth performing as traditional warrior characters."
-            },
-            {
-                title: "Drama Performance",
-                category: "Drama",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.07_PM_2.jpeg",
-                desc: "A stage performance by the youth cultural drama team."
-            },
-            {
-                title: "Traditional Drama Ensemble",
-                category: "Drama",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.08_PM.jpeg",
-                desc: "Drama performers and traditional stage characters in costume."
-            },
-            {
-                title: "Drama Rehearsal",
-                category: "Drama",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.08_PM_1.jpeg",
-                desc: "A cultural drama rehearsal with performers on the event stage."
-            },
-            {
-                title: "Ambedkar Jayanthi Speech",
-                category: "Ambedkar Jayanthi",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.09_PM.jpeg",
-                desc: "A youth speaker addressing the Ambedkar Jayanthi stage program."
-            },
-            {
-                title: "Ambedkar Jayanthi Address",
-                category: "Ambedkar Jayanthi",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.09_PM_1.jpeg",
-                desc: "Community members participating in the social justice memorial program."
-            },
-            {
-                title: "Ambedkar Jayanthi Children & Elders",
-                category: "Ambedkar Jayanthi",
-                image: "gallery/WhatsApp_Image_2026-12-26_at_3.42.09_PM_2.jpeg",
-                desc: "Children and elders gathering for the Ambedkar Jayanthi celebration."
-            },
-            {
-                title: "Samathuva Pongal Cooking",
-                category: "Pongal & Festivals",
-                image: "pongal1.jpg.jpg",
-                gradient: "from-gold-light via-gold to-maroon",
-                desc: "Families and women of Varpattu cooking Pongal together in clay pots over open woodfires in unity and celebration.",
-                svg: `<svg class="w-24 h-24 text-gold-light drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M7 9h10l1.5 6.5A5.5 5.5 0 0113 21h-2a5.5 5.5 0 01-5.5-5.5L7 9z"/><path d="M8.5 9c0-2 1.5-3.5 3.5-3.5s3.5 1.5 3.5 3.5"/><path d="M9 4c1-1.2 2-1.5 3-1.5s2 .3 3 1.5"/></svg>`
-            },
-            {
-                title: "Village Group Celebration & Sugarcane",
-                category: "Pongal & Festivals",
-                image: "pongal2.jpg.jpg",
-                gradient: "from-gold-light via-leaf to-maroon",
-                desc: "Generations of Varpattu gathering proudly in front of the festival banner framed by tall sugarcane.",
-                svg: `<svg class="w-24 h-24 text-gold-soft drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>`
-            },
-            {
-                title: "Dr. B.R. Ambedkar Jayanthi Stage",
-                category: "Ambedkar Jayanthi",
-                image: "pongal3.jpg.jpg",
-                gradient: "from-maroon-dark via-maroon to-maroon-light",
-                desc: "Evening stage program with youth volunteers, students, and elders honoring equality and social justice.",
-                svg: `<svg class="w-24 h-24 text-gold-light drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2l3 6.2L22 9l-5 4.8 1.2 6.8L12 17.5 5.8 20.6 7 13.8 2 9l7-.8L12 2z"/></svg>`
-            },
-            {
-                title: "Stage Honors & Shields",
-                category: "Ambedkar Jayanthi",
-                image: "pongal4.jpg.jpg",
-                gradient: "from-maroon-light via-gold to-maroon-dark",
-                desc: "Presenting shields and trophies to dedicated local achievers including doctors, police officers, and social activists.",
-                svg: `<svg class="w-24 h-24 text-gold-light drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="5"/><path d="M8.5 12.5L7 21l5-3 5 3-1.5-8.5"/></svg>`
-            },
-            {
-                title: "Prize Distribution to Children",
-                category: "Student Awards",
-                image: "pongal5.jpg.jpg",
-                gradient: "from-gold-light via-gold to-maroon",
-                desc: "Encouraging children and families with thoughtful gifts, household items, and stationery during Children's Day & Pongal.",
-                svg: `<svg class="w-24 h-24 text-ivory drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"/></svg>`
-            },
-            {
-                title: "10th & +2 Student Felicitation",
-                category: "Student Awards",
-                image: "pongal.jpg.jpg",
-                gradient: "from-gold via-maroon-light to-maroon-dark",
-                desc: "Honoring top-scoring SSLC (10th) and HSC (+2) students on stage to motivate academic excellence across Varpattu.",
-                svg: `<svg class="w-24 h-24 text-gold-soft drop-shadow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 14l9-5-9-5-9 5 9 5z"/><path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/></svg>`
-            }
-        ];
-
-        const galleryGrid = document.getElementById('gallery-grid');
-        let currentFilter = 'All';
-
-        function renderGallery() {
-            const list = currentFilter === 'All'
-                ? galleryItems
-                : galleryItems.filter(item => item.category === currentFilter);
-
-            galleryGrid.innerHTML = list.map(item => `
-                <div onclick="openLightbox(${galleryItems.indexOf(item)})"
-                     class="cursor-pointer group rounded-3xl overflow-hidden border border-gold/30 shadow-sm hover:shadow-xl transition-all bg-ivory flex flex-col">
-                    <div class="h-52 relative overflow-hidden bg-charcoal/10">
-                        ${item.mediaType === 'video'
-                            ? `<video src="${item.image}" preload="metadata" muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
-                               <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
-                                   <span class="w-14 h-14 rounded-full bg-maroon/90 text-ivory flex items-center justify-center shadow-lg border-2 border-gold/70">
-                                       <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
-                                   </span>
-                               </div>`
-                            : `<img src="${item.image}" alt="${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`}
-                        <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ivory/95 text-maroon text-[11px] font-bold uppercase tracking-wider shadow-sm">
-                                        ${currentLanguage === 'ta' ? (tamilTranslations[item.category] || item.category) : item.category}
-                        </span>
-                    </div>
-                    <div class="p-5 flex-1">
-                                    <h3 class="font-serif text-lg font-bold text-maroon mb-1.5 group-hover:text-gold transition-colors">${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}</h3>
-                                    <p class="text-xs sm:text-sm text-charcoal/75 leading-relaxed">${currentLanguage === 'ta' ? (tamilTranslations[item.desc] || item.desc) : item.desc}</p>
-                    </div>
-                </div>
-            `).join('');
-        }
-
-        document.querySelectorAll('.gfilter-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.gfilter-btn').forEach(b => {
-                    b.classList.remove('bg-maroon', 'text-ivory');
-                    b.classList.add('bg-maroon/10', 'text-maroon');
-                });
-                btn.classList.add('bg-maroon', 'text-ivory');
-                btn.classList.remove('bg-maroon/10', 'text-maroon');
-                currentFilter = btn.dataset.filter;
-                renderGallery();
-            });
-        });
-
-        renderGallery();
-
-        // 4. Lightbox Modal
-        const lightboxModal = document.getElementById('lightbox-modal');
-        window.openLightbox = function(index) {
-            const item = galleryItems[index];
-            document.getElementById('lightbox-art').className = `h-64 flex items-center justify-center overflow-hidden bg-charcoal/10`;
-            document.getElementById('lightbox-art').innerHTML = item.mediaType === 'video'
-                ? `<video src="${item.image}" controls autoplay playsinline preload="metadata" class="w-full h-full object-contain bg-charcoal"></video>`
-                : `<img src="${item.image}" alt="${currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title}" class="w-full h-full object-contain">`;
-            document.getElementById('lightbox-cat').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.category] || item.category) : item.category;
-            document.getElementById('lightbox-title').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.title] || item.title) : item.title;
-            document.getElementById('lightbox-desc').textContent = currentLanguage === 'ta' ? (tamilTranslations[item.desc] || item.desc) : item.desc;
-            lightboxModal.classList.remove('hidden');
-            lightboxModal.classList.add('flex');
-        };
-        window.closeLightbox = function() {
-            lightboxModal.classList.add('hidden');
-            lightboxModal.classList.remove('flex');
-            const video = lightboxModal.querySelector('video');
-            if (video) video.pause();
-        };
-
-        document.addEventListener('keydown', (event) => {
-            if (event.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
-        });
-
-        const backToTop = document.getElementById('back-to-top');
-        window.addEventListener('scroll', () => {
-            const show = window.scrollY > 600;
-            backToTop.classList.toggle('opacity-0', !show);
-            backToTop.classList.toggle('pointer-events-none', !show);
-        }, { passive: true });
-
-        // 5. Contact Form Validation
-        const contactForm = document.getElementById('contact-form');
-        const feedback = document.getElementById('contact-feedback');
-        contactForm.addEventListener('submit', (e) => {
-            const name = document.getElementById('c-name').value.trim();
-            const contact = document.getElementById('c-contact').value.trim();
-            const message = document.getElementById('c-message').value.trim();
-
+        document.getElementById("contact-form").addEventListener("submit", event => {
+            const name = document.getElementById("c-name").value.trim();
+            const contact = document.getElementById("c-contact").value.trim();
+            const message = document.getElementById("c-message").value.trim();
             if (!name || !contact || !message) {
-                e.preventDefault();
-                feedback.className = 'rounded-xl p-3.5 text-sm font-medium bg-red-50 text-red-700 border border-red-200';
-                feedback.textContent = currentLanguage === 'ta'
-                    ? tamilTranslations['Please complete all required fields marked with *.']
-                    : 'Please complete all required fields marked with *.';
-                feedback.classList.remove('hidden');
-                return;
+                event.preventDefault();
+                alert(currentLanguage === "ta" ? "* குறியிட்ட அனைத்து புலங்களையும் நிரப்பவும்." : "Please complete all required fields marked with *.");
             }
         });
 
