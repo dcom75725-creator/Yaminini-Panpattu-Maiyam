@@ -4,6 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம் — Varpattu, Ponnamaravathi</title>
+    <meta name="description" content="Yaminini Panpattu Maiyam is a community cultural trust in Varpattu supporting student education, village celebrations, achiever awards, drama and social causes.">
+    <meta name="theme-color" content="#6B1D2A">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Yaminini Panpattu Maiyam | யாமினி பண்பாட்டு மையம்">
+    <meta property="og:description" content="Education, culture, festivals, awards and community service in Varpattu since 2015.">
+    <meta property="og:image" content="https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/WhatsApp%20Image%202026-12-26%20at%201.10.42%20PM.jpeg">
+    <link rel="canonical" href="https://dcom75725-creator.github.io/Yaminini-Panpattu-Maiyam/">
 
     <!-- Google Fonts: Noto Sans Tamil, Playfair Display & Poppins -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -368,6 +375,7 @@
                     <button data-filter="Award Function" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Award Function</button>
                     <button data-filter="Independence Day" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Independence Day</button>
                     <button data-filter="Drama" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Drama</button>
+                    <button data-filter="Videos" class="gfilter-btn px-4 py-2 rounded-full text-xs font-semibold bg-maroon/10 text-maroon hover:bg-maroon/20 transition-colors">Videos</button>
                 </div>
             </div>
             <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -530,6 +538,24 @@
         </div>
     </footer>
 
+    <!-- Quick social and scroll actions -->
+    <a href="https://www.instagram.com/yam.ini1404/" target="_blank" rel="noopener noreferrer"
+       aria-label="Visit Yaminini Panpattu Maiyam on Instagram"
+       class="fixed z-40 right-4 bottom-20 w-12 h-12 rounded-full bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 text-white shadow-xl flex items-center justify-center border-2 border-white/80 hover:scale-105 transition-transform">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2">
+            <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+            <circle cx="12" cy="12" r="4"></circle>
+            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle>
+        </svg>
+    </a>
+    <button id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+            aria-label="Back to top"
+            class="fixed z-40 right-4 bottom-4 w-12 h-12 rounded-full bg-maroon text-ivory shadow-xl flex items-center justify-center border-2 border-gold/70 opacity-0 pointer-events-none transition-all">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 15l7-7 7 7"></path>
+        </svg>
+    </button>
+
     <!-- ==================== LIGHTBOX MODAL ==================== -->
     <div id="lightbox-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 modal-backdrop bg-charcoal/85" onclick="closeLightbox()">
         <div class="bg-ivory w-full max-w-lg rounded-3xl overflow-hidden border-2 border-gold shadow-2xl" onclick="event.stopPropagation()">
@@ -575,6 +601,20 @@
 
         // 3. Gallery Items & Filtering
         const galleryItems = [
+            {
+                title: "Community Function Video",
+                category: "Videos",
+                mediaType: "video",
+                image: "gallery/videos/WhatsApp_Video_2026-12-26_at_3.42.05_PM.mp4",
+                desc: "A video moment from a Yaminini Panpattu Maiyam community program."
+            },
+            {
+                title: "Cultural Program Video",
+                category: "Videos",
+                mediaType: "video",
+                image: "gallery/videos/WhatsApp_Video_2026-12-26_at_3.42.06_PM.mp4",
+                desc: "Cultural activities and performances recorded during a trust program."
+            },
             {
                 title: "Community Award Felicitation",
                 category: "Award Function",
@@ -727,7 +767,14 @@
                 <div onclick="openLightbox(${galleryItems.indexOf(item)})"
                      class="cursor-pointer group rounded-3xl overflow-hidden border border-gold/30 shadow-sm hover:shadow-xl transition-all bg-ivory flex flex-col">
                     <div class="h-52 relative overflow-hidden bg-charcoal/10">
-                        <img src="${item.image}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+                        ${item.mediaType === 'video'
+                            ? `<video src="${item.image}" preload="metadata" muted playsinline class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"></video>
+                               <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                   <span class="w-14 h-14 rounded-full bg-maroon/90 text-ivory flex items-center justify-center shadow-lg border-2 border-gold/70">
+                                       <svg class="w-6 h-6 ml-1" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+                                   </span>
+                               </div>`
+                            : `<img src="${item.image}" alt="${item.title}" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`}
                         <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ivory/95 text-maroon text-[11px] font-bold uppercase tracking-wider shadow-sm">
                             ${item.category}
                         </span>
@@ -760,7 +807,9 @@
         window.openLightbox = function(index) {
             const item = galleryItems[index];
             document.getElementById('lightbox-art').className = `h-64 flex items-center justify-center overflow-hidden bg-charcoal/10`;
-            document.getElementById('lightbox-art').innerHTML = `<img src="${item.image}" alt="${item.title}" class="w-full h-full object-contain">`;
+            document.getElementById('lightbox-art').innerHTML = item.mediaType === 'video'
+                ? `<video src="${item.image}" controls autoplay playsinline preload="metadata" class="w-full h-full object-contain bg-charcoal"></video>`
+                : `<img src="${item.image}" alt="${item.title}" class="w-full h-full object-contain">`;
             document.getElementById('lightbox-cat').textContent = item.category;
             document.getElementById('lightbox-title').textContent = item.title;
             document.getElementById('lightbox-desc').textContent = item.desc;
@@ -770,7 +819,20 @@
         window.closeLightbox = function() {
             lightboxModal.classList.add('hidden');
             lightboxModal.classList.remove('flex');
+            const video = lightboxModal.querySelector('video');
+            if (video) video.pause();
         };
+
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && !lightboxModal.classList.contains('hidden')) closeLightbox();
+        });
+
+        const backToTop = document.getElementById('back-to-top');
+        window.addEventListener('scroll', () => {
+            const show = window.scrollY > 600;
+            backToTop.classList.toggle('opacity-0', !show);
+            backToTop.classList.toggle('pointer-events-none', !show);
+        }, { passive: true });
 
         // 5. Contact Form Validation
         const contactForm = document.getElementById('contact-form');
