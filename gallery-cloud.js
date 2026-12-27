@@ -31,7 +31,7 @@ if (isSupabaseConfigured) {
                 storageName: file.name,
                 titleEn: localItem?.titleEn || file.name,
                 titleTa: localItem?.titleTa || file.name,
-                category: localItem?.category || "Admin Uploads",
+                category: localItem?.category || "Community Photos",
                 image: publicUrl.publicUrl,
                 descEn: localItem?.descEn || "Photo shared by Yaminini Panpattu Maiyam.",
                 descTa: localItem?.descTa || "யாமினி பண்பாட்டு மையம் பகிர்ந்த புகைப்படம்."
