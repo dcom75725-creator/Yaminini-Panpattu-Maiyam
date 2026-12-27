@@ -335,6 +335,7 @@
         }
         .filter-button.active { color: white; border-color: var(--teal); background: var(--teal); }
         .gallery-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 28px; }
+        .gallery-status { min-height: 20px; margin: 12px 0 0; color: var(--muted); font-size: 12px; }
         .gallery-card {
             overflow: hidden;
             border-radius: 18px;
@@ -667,7 +668,9 @@
                     <button class="filter-button" data-filter="Award Function" data-en="Award Function" data-ta="விருது விழா">Award Function</button>
                     <button class="filter-button" data-filter="Independence Day" data-en="Independence Day" data-ta="சுதந்திர தினம்">Independence Day</button>
                     <button class="filter-button" data-filter="Drama" data-en="Drama" data-ta="நாடகம்">Drama</button>
+                    <button class="filter-button" data-filter="Admin Uploads" data-en="New Photos" data-ta="புதிய புகைப்படங்கள்">New Photos</button>
                 </div>
+                <p class="gallery-status" id="gallery-status" role="status" aria-live="polite"></p>
                 <div class="gallery-grid" id="gallery-grid"></div>
             </div>
         </section>
@@ -872,6 +875,7 @@
                         <a href="#activities" data-en="What We Do" data-ta="எங்கள் பணிகள்">What We Do</a>
                         <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
                         <a href="#transparency" data-en="Transparency" data-ta="வெளிப்படைத்தன்மை">Transparency</a>
+                        <a href="admin.html">Admin Login</a>
                     </div>
                 </div>
                 <div>
@@ -925,16 +929,31 @@
 
         function renderGallery() {
             const items = currentFilter === "All" ? galleryItems : galleryItems.filter(item => item.category === currentFilter);
+            const escapeHtml = value => String(value).replace(/[&<>"']/g, character => ({
+                "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+            })[character]);
             galleryGrid.innerHTML = items.map(item => `
                 <article class="gallery-card">
-                    <img src="${item.image}" loading="lazy" alt="${currentLanguage === "ta" ? item.titleTa : item.titleEn}">
+                    <img src="${escapeHtml(item.image)}" loading="lazy" alt="${escapeHtml(currentLanguage === "ta" ? item.titleTa : item.titleEn)}">
                     <div class="gallery-card-body">
-                        <h3>${currentLanguage === "ta" ? item.titleTa : item.titleEn}</h3>
-                        <p>${currentLanguage === "ta" ? item.descTa : item.descEn}</p>
+                        <h3>${escapeHtml(currentLanguage === "ta" ? item.titleTa : item.titleEn)}</h3>
+                        <p>${escapeHtml(currentLanguage === "ta" ? item.descTa : item.descEn)}</p>
                     </div>
                 </article>
             `).join("");
         }
+
+        window.addCloudGalleryPhotos = photos => {
+            galleryItems.push(...photos);
+            renderGallery();
+        };
+
+        window.replaceGalleryWithCloudPhotos = photos => {
+            galleryItems.splice(0, galleryItems.length, ...photos);
+            renderGallery();
+        };
+
+        window.getLocalGalleryItems = () => galleryItems;
 
         function applyLanguage(language) {
             currentLanguage = language;
@@ -978,5 +997,6 @@
 
         applyLanguage(currentLanguage);
     </script>
+    <script type="module" src="gallery-cloud.js"></script>
 </body>
 </html>
