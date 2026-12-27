@@ -381,6 +381,12 @@
         .policy-list summary { cursor: pointer; padding: 16px; color: var(--teal); font-size: 13px; font-weight: 700; }
         .policy-list details p { margin: 0; padding: 0 16px 16px; color: var(--muted); font-size: 12px; line-height: 1.8; }
 
+        /* Help requests */
+        .help-request { background: #edf8f9; }
+        .help-request-grid { display: grid; grid-template-columns: .85fr 1.15fr; align-items: start; gap: 60px; }
+        .help-request-note { margin-top: 24px; padding: 18px; border-left: 4px solid var(--coral); border-radius: 10px; color: var(--muted); background: white; font-size: 13px; line-height: 1.8; }
+        .help-form { padding: 30px; border: 1px solid #dce9e9; border-radius: 24px; background: white; box-shadow: 0 16px 36px rgba(19,118,138,.08); }
+
         /* Contact */
         .contact { background: white; }
         .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; }
@@ -444,7 +450,7 @@
             .nav.open { display: grid; gap: 12px; }
             .menu-button { display: grid; place-items: center; }
             .header-donate { display: none; }
-            .hero-grid, .mission-grid, .showcase-grid, .story-grid, .contact-grid { grid-template-columns: 1fr; }
+            .hero-grid, .mission-grid, .showcase-grid, .story-grid, .contact-grid, .help-request-grid { grid-template-columns: 1fr; }
             .hero { padding: 70px 0; }
             .hero-grid { gap: 44px; }
             .hero-visual { min-height: 400px; }
@@ -508,6 +514,7 @@
                 <a href="#projects" data-en="Events & Impact" data-ta="நிகழ்வுகள் & பணி">Events &amp; Impact</a>
                 <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
                 <a href="#transparency" data-en="Transparency" data-ta="வெளிப்படைத்தன்மை">Transparency</a>
+                <a href="#request-help" data-en="Request Help" data-ta="உதவி கோருங்கள்">Request Help</a>
                 <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
             </nav>
             <div class="nav-actions">
@@ -745,6 +752,57 @@
                         </p>
                     </details>
                 </div>
+            </div>
+        </section>
+
+        <section class="section help-request" id="request-help">
+            <div class="container help-request-grid">
+                <div>
+                    <div class="eyebrow" data-en="Community Support" data-ta="சமூக ஆதரவு">Community Support</div>
+                    <h2 class="section-title" data-en="Request help from the trust" data-ta="அறக்கட்டளையிடம் உதவி கோருங்கள்">Request help from the trust</h2>
+                    <p class="section-copy" data-en="If you or your family need support, send us a request. Tell us how to reach you and briefly describe what help you are seeking."
+                       data-ta="உங்களுக்கோ உங்கள் குடும்பத்திற்கோ ஆதரவு தேவைப்பட்டால், கோரிக்கையை அனுப்புங்கள். உங்களை எப்படித் தொடர்புகொள்வது மற்றும் எந்த உதவி தேவை என்பதைச் சுருக்கமாகத் தெரிவிக்கவும்.">
+                        If you or your family need support, send us a request. Tell us how to reach you and briefly describe what help you are seeking.
+                    </p>
+                    <p class="help-request-note" data-en="Submitting a request does not guarantee assistance. The trust will review your request and contact you. Please do not include passwords, bank details, government ID numbers, or medical documents in this form."
+                       data-ta="கோரிக்கையை அனுப்புவது உதவி கிடைப்பதை உறுதிசெய்யாது. அறக்கட்டளை கோரிக்கையைப் பரிசீலித்து உங்களைத் தொடர்புகொள்ளும். கடவுச்சொல், வங்கி விவரம், அரசு அடையாள எண் அல்லது மருத்துவ ஆவணங்களை இந்தப் படிவத்தில் பகிர வேண்டாம்.">
+                        Submitting a request does not guarantee assistance. The trust will review your request and contact you. Please do not include passwords, bank details, government ID numbers, or medical documents in this form.
+                    </p>
+                </div>
+                <form class="help-form" id="help-request-form" action="https://formsubmit.co/dcom75725@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="Help request from Yaminini Panpattu Maiyam website">
+                    <input type="hidden" name="_captcha" value="false">
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="help-name" data-en="Full Name *" data-ta="முழுப் பெயர் *">Full Name *</label>
+                            <input id="help-name" name="name" type="text" required autocomplete="name" placeholder="Your name" data-placeholder-en="Your name" data-placeholder-ta="உங்கள் பெயர்">
+                        </div>
+                        <div class="field">
+                            <label for="help-contact" data-en="Phone / Email *" data-ta="தொலைபேசி / மின்னஞ்சல் *">Phone / Email *</label>
+                            <input id="help-contact" name="phone_or_email" type="text" required autocomplete="tel" placeholder="Phone or email" data-placeholder-en="Phone or email" data-placeholder-ta="தொலைபேசி அல்லது மின்னஞ்சல்">
+                        </div>
+                    </div>
+                    <div class="form-grid">
+                        <div class="field">
+                            <label for="help-village" data-en="Village / Area *" data-ta="கிராமம் / பகுதி *">Village / Area *</label>
+                            <input id="help-village" name="village_or_area" type="text" required autocomplete="address-level2" placeholder="Your village or area" data-placeholder-en="Your village or area" data-placeholder-ta="உங்கள் கிராமம் அல்லது பகுதி">
+                        </div>
+                        <div class="field">
+                            <label for="help-category" data-en="Type of help *" data-ta="தேவையான உதவி *">Type of help *</label>
+                            <select id="help-category" name="help_category" required>
+                                <option value="" disabled selected data-en="Choose a category" data-ta="வகையைத் தேர்ந்தெடுக்கவும்">Choose a category</option>
+                                <option data-en="Education / student support" data-ta="கல்வி / மாணவர் ஆதரவு">Education / student support</option>
+                                <option data-en="Community support" data-ta="சமூக ஆதரவு">Community support</option>
+                                <option data-en="Other / not sure" data-ta="மற்றவை / தெரியவில்லை">Other / not sure</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="field">
+                        <label for="help-message" data-en="Briefly describe the help you need *" data-ta="தேவையான உதவியைச் சுருக்கமாக விவரிக்கவும் *">Briefly describe the help you need *</label>
+                        <textarea id="help-message" name="request_details" required maxlength="2000" placeholder="Please do not include sensitive personal information." data-placeholder-en="Please do not include sensitive personal information." data-placeholder-ta="தனிப்பட்ட ரகசிய தகவல்களைப் பகிர வேண்டாம்."></textarea>
+                    </div>
+                    <button class="btn" type="submit"><span data-en="Send Help Request" data-ta="உதவி கோரிக்கையை அனுப்புங்கள்">Send Help Request</span><span class="btn-arrow">→</span></button>
+                </form>
             </div>
         </section>
 
