@@ -347,6 +347,40 @@
         .gallery-card h3 { margin: 0 0 6px; color: var(--teal); font-size: 15px; }
         .gallery-card p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.7; }
 
+        /* Transparency */
+        .transparency { background: var(--white); }
+        .trust-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 36px; }
+        .trust-card {
+            min-height: 220px;
+            padding: 26px;
+            border: 1px solid #e2ecec;
+            border-radius: 18px;
+            background: var(--cream);
+        }
+        .trust-card-wide { grid-column: span 2; }
+        .trust-card h3 { margin: 0 0 12px; color: var(--teal); font-size: 17px; }
+        .trust-card p, .trust-card li { color: var(--muted); font-size: 12px; line-height: 1.8; }
+        .trust-card ul { margin: 0; padding-left: 18px; }
+        .pending-badge {
+            display: inline-flex;
+            margin-top: 12px;
+            padding: 6px 10px;
+            border-radius: 999px;
+            color: #8a5a37;
+            background: #fff0df;
+            font-size: 10px;
+            font-weight: 800;
+            letter-spacing: .4px;
+        }
+        .committee-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+        .committee-member { padding: 14px; border: 1px solid #edf0ef; border-radius: 12px; background: white; }
+        .committee-member strong { display: block; color: var(--teal); font-size: 12px; }
+        .committee-member span { color: var(--muted); font-size: 11px; }
+        .policy-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+        .policy-list details { border: 1px solid #e2ecec; border-radius: 12px; background: white; }
+        .policy-list summary { cursor: pointer; padding: 16px; color: var(--teal); font-size: 13px; font-weight: 700; }
+        .policy-list details p { margin: 0; padding: 0 16px 16px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+
         /* Contact */
         .contact { background: white; }
         .contact-grid { display: grid; grid-template-columns: .85fr 1.15fr; gap: 60px; }
@@ -421,6 +455,9 @@
             .showcase-grid { gap: 38px; }
             .showcase-image { height: 350px; }
             .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+            .trust-grid { grid-template-columns: repeat(2, 1fr); }
+            .trust-card-wide { grid-column: span 2; }
+            .committee-list, .policy-list { grid-template-columns: 1fr 1fr; }
             .footer-grid { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 640px) {
@@ -447,6 +484,8 @@
             .activity-icon { width: 58px; height: 58px; }
             .gallery-head { align-items: start; flex-direction: column; }
             .gallery-card img, .gallery-card video { height: 210px; }
+            .trust-grid, .committee-list, .policy-list { grid-template-columns: 1fr; }
+            .trust-card-wide { grid-column: auto; }
             .contact-grid { gap: 38px; }
             .footer-grid { grid-template-columns: 1fr; gap: 28px; }
             .footer-bottom { flex-direction: column; gap: 8px; }
@@ -468,6 +507,7 @@
                 <a href="#activities" data-en="What We Do" data-ta="எங்கள் பணிகள்">What We Do</a>
                 <a href="#projects" data-en="Events & Impact" data-ta="நிகழ்வுகள் & பணி">Events &amp; Impact</a>
                 <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
+                <a href="#transparency" data-en="Transparency" data-ta="வெளிப்படைத்தன்மை">Transparency</a>
                 <a href="#contact" data-en="Contact" data-ta="தொடர்பு">Contact</a>
             </nav>
             <div class="nav-actions">
@@ -625,6 +665,89 @@
             </div>
         </section>
 
+        <section class="section transparency" id="transparency">
+            <div class="container">
+                <div class="eyebrow" data-en="Transparency & Accountability" data-ta="வெளிப்படைத்தன்மை & பொறுப்புணர்வு">Transparency &amp; Accountability</div>
+                <h2 class="section-title" data-en="How we serve with trust" data-ta="நம்பிக்கையுடன் எங்கள் சேவை">How we serve with trust</h2>
+                <p class="section-copy" data-en="We publish the trust’s governance and verified financial information here. Details marked as pending will be added only after official confirmation."
+                   data-ta="அறக்கட்டளையின் நிர்வாகம் மற்றும் சரிபார்க்கப்பட்ட நிதித் தகவல்களை இங்கு வெளியிடுவோம். அதிகாரப்பூர்வமாக உறுதிசெய்யப்பட்ட பின் மட்டுமே நிலுவையில் உள்ள விவரங்கள் சேர்க்கப்படும்.">
+                    We publish the trust’s governance and verified financial information here. Details marked as pending will be added only after official confirmation.
+                </p>
+
+                <div class="trust-grid">
+                    <article class="trust-card">
+                        <h3 data-en="Donation use" data-ta="நன்கொடையின் பயன்பாடு">Donation use</h3>
+                        <p data-en="Support is used for confirmed community needs such as student awards, event costs, education encouragement and local cultural programs."
+                           data-ta="மாணவர் விருதுகள், நிகழ்ச்சி செலவுகள், கல்வி ஊக்கம் மற்றும் உள்ளூர் கலாசார நிகழ்ச்சிகள் போன்ற உறுதிசெய்யப்பட்ட சமூகத் தேவைகளுக்கே ஆதரவு பயன்படுத்தப்படும்.">
+                            Support is used for confirmed community needs such as student awards, event costs, education encouragement and local cultural programs.
+                        </p>
+                        <span class="pending-badge" data-en="Detailed budget pending" data-ta="விரிவான பட்ஜெட் நிலுவையில்">Detailed budget pending</span>
+                    </article>
+                    <article class="trust-card">
+                        <h3 data-en="Official registration" data-ta="அதிகாரப்பூர்வ பதிவு">Official registration</h3>
+                        <p data-en="Trust registration number and legal status will be displayed here when official documents are supplied."
+                           data-ta="அதிகாரப்பூர்வ ஆவணங்கள் வழங்கப்பட்டதும் அறக்கட்டளை பதிவு எண் மற்றும் சட்டத் தகுதி இங்கே காட்டப்படும்.">
+                            Trust registration number and legal status will be displayed here when official documents are supplied.
+                        </p>
+                        <span class="pending-badge" data-en="Certificate pending" data-ta="சான்றிதழ் நிலுவையில்">Certificate pending</span>
+                    </article>
+                    <article class="trust-card">
+                        <h3 data-en="Donation details" data-ta="நன்கொடை விவரங்கள்">Donation details</h3>
+                        <p data-en="Please contact the trust before donating. Official bank or UPI details will be published here only after verification."
+                           data-ta="நன்கொடை வழங்குவதற்கு முன் அறக்கட்டளையைத் தொடர்புகொள்ளவும். சரிபார்க்கப்பட்ட அதிகாரப்பூர்வ வங்கி அல்லது UPI விவரங்கள் மட்டுமே இங்கே வெளியிடப்படும்.">
+                            Please contact the trust before donating. Official bank or UPI details will be published here only after verification.
+                        </p>
+                        <span class="pending-badge" data-en="Bank / UPI pending" data-ta="வங்கி / UPI நிலுவையில்">Bank / UPI pending</span>
+                    </article>
+                    <article class="trust-card trust-card-wide">
+                        <h3 data-en="Governing committee" data-ta="நிர்வாகக் குழு">Governing committee</h3>
+                        <p data-en="Committee roles and names are awaiting official confirmation."
+                           data-ta="குழு பொறுப்புகள் மற்றும் பெயர்களுக்கு அதிகாரப்பூர்வ உறுதி தேவை.">
+                            Committee roles and names are awaiting official confirmation.
+                        </p>
+                        <div class="committee-list">
+                            <div class="committee-member"><strong data-en="President" data-ta="தலைவர்">President</strong><span data-en="Name pending" data-ta="பெயர் நிலுவையில்">Name pending</span></div>
+                            <div class="committee-member"><strong data-en="Secretary" data-ta="செயலாளர்">Secretary</strong><span data-en="Name pending" data-ta="பெயர் நிலுவையில்">Name pending</span></div>
+                            <div class="committee-member"><strong data-en="Treasurer" data-ta="பொருளாளர்">Treasurer</strong><span data-en="Name pending" data-ta="பெயர் நிலுவையில்">Name pending</span></div>
+                        </div>
+                    </article>
+                    <article class="trust-card">
+                        <h3 data-en="Reports & documents" data-ta="அறிக்கைகள் & ஆவணங்கள்">Reports &amp; documents</h3>
+                        <ul>
+                            <li data-en="Annual report: pending" data-ta="ஆண்டு அறிக்கை: நிலுவையில்">Annual report: pending</li>
+                            <li data-en="Audited statement: pending" data-ta="தணிக்கை அறிக்கை: நிலுவையில்">Audited statement: pending</li>
+                            <li data-en="80G / 12A status: pending" data-ta="80G / 12A தகுதி: நிலுவையில்">80G / 12A status: pending</li>
+                        </ul>
+                    </article>
+                </div>
+
+                <h3 class="section-title" style="font-size: 25px; margin-top: 48px;" data-en="Policies" data-ta="கொள்கைகள்">Policies</h3>
+                <div class="policy-list">
+                    <details>
+                        <summary data-en="Privacy" data-ta="தனியுரிமை">Privacy</summary>
+                        <p data-en="Information submitted through this website is used only to respond to inquiries. Please do not submit passwords or sensitive financial information."
+                           data-ta="இந்த இணையதளம் மூலம் அனுப்பப்படும் தகவல்கள் விசாரணைகளுக்கு பதிலளிக்க மட்டுமே பயன்படுத்தப்படும். கடவுச்சொல் அல்லது நிதி தகவல்களை அனுப்ப வேண்டாம்.">
+                            Information submitted through this website is used only to respond to inquiries. Please do not submit passwords or sensitive financial information.
+                        </p>
+                    </details>
+                    <details>
+                        <summary data-en="Refund & cancellation" data-ta="பணம் திருப்பம் & ரத்து">Refund &amp; cancellation</summary>
+                        <p data-en="Donation refund requests must be sent with the payment reference through the contact form or phone numbers. Any eligible refund is subject to verification and the original payment method."
+                           data-ta="நன்கொடை திருப்பம் கோரிக்கைகள் கட்டண குறிப்பு இணைத்து தொடர்பு படிவம் அல்லது தொலைபேசி மூலம் அனுப்பப்பட வேண்டும். உரிமை உள்ள திருப்பம் சரிபார்ப்பு மற்றும் அசல் கட்டண முறைக்கு உட்பட்டது.">
+                            Donation refund requests must be sent with the payment reference through the contact form or phone numbers. Any eligible refund is subject to verification and the original payment method.
+                        </p>
+                    </details>
+                    <details>
+                        <summary data-en="Safeguarding" data-ta="பாதுகாப்புக் கொள்கை">Safeguarding</summary>
+                        <p data-en="Student and volunteer participation should take place with appropriate consent, supervision and privacy. Concerns can be reported to the trust using the contact details on this page."
+                           data-ta="மாணவர் மற்றும் தன்னார்வலர் பங்கேற்பு உரிய அனுமதி, மேற்பார்வை மற்றும் தனியுரிமையுடன் நடைபெற வேண்டும். கவலைகளை இந்தப் பக்கத்தின் தொடர்பு விவரங்கள் மூலம் அறிக்கையிடலாம்.">
+                            Student and volunteer participation should take place with appropriate consent, supervision and privacy. Concerns can be reported to the trust using the contact details on this page.
+                        </p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
         <section class="section contact" id="contact">
             <div class="container contact-grid">
                 <div>
@@ -690,6 +813,7 @@
                         <a href="#about" data-en="Our Story" data-ta="எங்கள் வரலாறு">Our Story</a>
                         <a href="#activities" data-en="What We Do" data-ta="எங்கள் பணிகள்">What We Do</a>
                         <a href="#gallery" data-en="Gallery" data-ta="புகைப்படங்கள்">Gallery</a>
+                        <a href="#transparency" data-en="Transparency" data-ta="வெளிப்படைத்தன்மை">Transparency</a>
                     </div>
                 </div>
                 <div>
